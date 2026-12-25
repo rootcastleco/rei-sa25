@@ -1,0 +1,1730 @@
+{
+  "JA": {
+    "file": "connector_bnc.step",
+    "rotation": 0,
+    "footprint": "Amphenol-031-5431-revL",
+    "mpn": "031-5431"
+  },
+  "KAC": {
+    "file": "part_Relay_SMD_Relay_DPDT_Omron_G6K-2F-Y_package_a5d9a.step",
+    "rotation": 0,
+    "footprint": "Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y",
+    "mpn": "G6K-2F-Y DC5"
+  },
+  "Q1": {
+    "file": "part_Package_TO_SOT_SMD_SOT-23_package_fd357.step",
+    "rotation": 0,
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "mpn": "2N7002,215"
+  },
+  "R1": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D1": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "1N4148WS-7-F"
+  },
+  "C1": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 100nF/50V"
+  },
+  "R2": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "RT0603BRD07909KL"
+  },
+  "R3": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "RT0603BRD07101KL"
+  },
+  "C2": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 2.2pF C0G"
+  },
+  "C3": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 18pF C0G"
+  },
+  "CTA": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "GRM1885C1H1R0CA01D"
+  },
+  "KAR": {
+    "file": "part_Relay_SMD_Relay_DPDT_Omron_G6K-2F-Y_package_a5d9a.step",
+    "rotation": 0,
+    "footprint": "Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y",
+    "mpn": "G6K-2F-Y DC5"
+  },
+  "Q2": {
+    "file": "part_Package_TO_SOT_SMD_SOT-23_package_fd357.step",
+    "rotation": 0,
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "mpn": "2N7002,215"
+  },
+  "R4": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D2": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "1N4148WS-7-F"
+  },
+  "R5": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 330R"
+  },
+  "D3": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "BAV21WS-7-F"
+  },
+  "D4": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "BAV21WS-7-F"
+  },
+  "UABUF": {
+    "file": "part_Package_CSP_LFCSP-8-1EP_3x3mm_P0_5mm_EP1_45x1_74mm_package_41cc1.step",
+    "rotation": 0,
+    "footprint": "Package_CSP:LFCSP-8-1EP_3x3mm_P0.5mm_EP1.45x1.74mm",
+    "mpn": "ADA4817-1ACPZ-R7"
+  },
+  "C4": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C5": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "UAFDA": {
+    "file": "part_TI-RGT0016_package_b26ba.step",
+    "rotation": 0,
+    "footprint": "TI-RGT0016",
+    "mpn": "THS4541IRGTR"
+  },
+  "R6": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 402R"
+  },
+  "R7": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 402R"
+  },
+  "R8": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 402R"
+  },
+  "R9": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 402R"
+  },
+  "C6": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C7": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "R10": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 49.9R"
+  },
+  "R11": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 49.9R"
+  },
+  "C8": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 47pF C0G"
+  },
+  "JB": {
+    "file": "connector_bnc.step",
+    "rotation": 0,
+    "footprint": "Amphenol-031-5431-revL",
+    "mpn": "031-5431"
+  },
+  "KBC": {
+    "file": "part_Relay_SMD_Relay_DPDT_Omron_G6K-2F-Y_package_a5d9a.step",
+    "rotation": 0,
+    "footprint": "Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y",
+    "mpn": "G6K-2F-Y DC5"
+  },
+  "Q3": {
+    "file": "part_Package_TO_SOT_SMD_SOT-23_package_fd357.step",
+    "rotation": 0,
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "mpn": "2N7002,215"
+  },
+  "R12": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D5": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "1N4148WS-7-F"
+  },
+  "C9": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 100nF/50V"
+  },
+  "R13": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "RT0603BRD07909KL"
+  },
+  "R14": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "RT0603BRD07101KL"
+  },
+  "C10": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 2.2pF C0G"
+  },
+  "C11": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 18pF C0G"
+  },
+  "CTB": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "GRM1885C1H1R0CA01D"
+  },
+  "KBR": {
+    "file": "part_Relay_SMD_Relay_DPDT_Omron_G6K-2F-Y_package_a5d9a.step",
+    "rotation": 0,
+    "footprint": "Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y",
+    "mpn": "G6K-2F-Y DC5"
+  },
+  "Q4": {
+    "file": "part_Package_TO_SOT_SMD_SOT-23_package_fd357.step",
+    "rotation": 0,
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "mpn": "2N7002,215"
+  },
+  "R15": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D6": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "1N4148WS-7-F"
+  },
+  "R16": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 330R"
+  },
+  "D7": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "BAV21WS-7-F"
+  },
+  "D8": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "BAV21WS-7-F"
+  },
+  "UBBUF": {
+    "file": "part_Package_CSP_LFCSP-8-1EP_3x3mm_P0_5mm_EP1_45x1_74mm_package_41cc1.step",
+    "rotation": 0,
+    "footprint": "Package_CSP:LFCSP-8-1EP_3x3mm_P0.5mm_EP1.45x1.74mm",
+    "mpn": "ADA4817-1ACPZ-R7"
+  },
+  "C12": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C13": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "UBFDA": {
+    "file": "part_TI-RGT0016_package_b26ba.step",
+    "rotation": 0,
+    "footprint": "TI-RGT0016",
+    "mpn": "THS4541IRGTR"
+  },
+  "R17": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 402R"
+  },
+  "R18": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 402R"
+  },
+  "R19": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 402R"
+  },
+  "R20": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 402R"
+  },
+  "C14": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C15": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "R21": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 49.9R"
+  },
+  "R22": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 49.9R"
+  },
+  "C16": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 47pF C0G"
+  },
+  "UADC": {
+    "file": "part_TI-RGC0064H_package_5c158.step",
+    "rotation": 0,
+    "footprint": "TI-RGC0064H",
+    "mpn": "ADS4225IRGCR"
+  },
+  "R23": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 0,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R24": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 0,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R25": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 0,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R26": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 0,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R27": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 0,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R28": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 0,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R29": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 90,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R30": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 90,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R31": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 90,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R32": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 90,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R33": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 90,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R34": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 90,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R35": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 90,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R36": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 90,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R37": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 180,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R38": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 180,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R39": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 180,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R40": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 180,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R41": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 180,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R42": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 180,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R43": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 180,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R44": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 180,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R45": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 180,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R46": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 180,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "R47": {
+    "file": "part_0402_R_d288a.step",
+    "rotation": 90,
+    "footprint": "0402",
+    "mpn": "RC0402FR-0722RL"
+  },
+  "C17": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "GRM188R71H104KA93D"
+  },
+  "C18": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "GRM188R71H104KA93D"
+  },
+  "C19": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "GRM188R71H104KA93D"
+  },
+  "C20": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "GRM188R71H104KA93D"
+  },
+  "C21": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "GRM188R71H104KA93D"
+  },
+  "C22": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "GRM188R71H104KA93D"
+  },
+  "C23": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "XADC": {
+    "file": "part_AK3B-3225_package_529ef.step",
+    "rotation": 0,
+    "footprint": "AK3B-3225",
+    "mpn": "AK3BDAF1-100.0000T"
+  },
+  "C24": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C25": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C26": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "R48": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100R"
+  },
+  "UFPGA": {
+    "file": "part_Package_QFP_TQFP-144_20x20mm_P0_5mm_package_1a0f4.step",
+    "rotation": 0,
+    "footprint": "Package_QFP:TQFP-144_20x20mm_P0.5mm",
+    "mpn": "LFE5U-25F-7TG144C"
+  },
+  "R49": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 10k"
+  },
+  "R50": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 10k"
+  },
+  "R51": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 10k"
+  },
+  "R52": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 10k"
+  },
+  "R53": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 10k"
+  },
+  "R54": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 10k"
+  },
+  "R55": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 10k"
+  },
+  "R56": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 10k"
+  },
+  "R57": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 10k"
+  },
+  "C27": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C28": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C29": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C30": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C31": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C32": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C33": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 4.7uF"
+  },
+  "C34": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C35": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C36": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C37": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C38": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 4.7uF"
+  },
+  "C39": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C40": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C41": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C42": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C43": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C44": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C45": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 4.7uF"
+  },
+  "C46": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C47": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C48": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 4.7uF"
+  },
+  "UFLASH": {
+    "file": "part_Package_SO_SOIC-8_5_3x5_3mm_P1_27mm_package_cc42d.step",
+    "rotation": 0,
+    "footprint": "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm",
+    "mpn": "W25Q32JVSSIQ"
+  },
+  "C49": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "JTAG": {
+    "file": "part_Connector_PinHeader_2_54mm_PinHeader_2x05_P2_54mm_Vertical_package_034eb.step",
+    "rotation": 0,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical",
+    "mpn": "Samtec TSW-105-07-G-D"
+  },
+  "JLOGIC": {
+    "file": "connector_idc.step",
+    "rotation": 0,
+    "footprint": "Connector_IDC:IDC-Header_2x08_P2.54mm_Horizontal",
+    "mpn": "61201621721"
+  },
+  "R58": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100R"
+  },
+  "R59": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D9": {
+    "file": "part_Diode_SMD_D_SOD-882_package_08075.step",
+    "rotation": 90,
+    "footprint": "Diode_SMD:D_SOD-882",
+    "mpn": "PESD5V0S1UL,315"
+  },
+  "R60": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100R"
+  },
+  "R61": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D10": {
+    "file": "part_Diode_SMD_D_SOD-882_package_08075.step",
+    "rotation": 90,
+    "footprint": "Diode_SMD:D_SOD-882",
+    "mpn": "PESD5V0S1UL,315"
+  },
+  "R62": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100R"
+  },
+  "R63": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D11": {
+    "file": "part_Diode_SMD_D_SOD-882_package_08075.step",
+    "rotation": 90,
+    "footprint": "Diode_SMD:D_SOD-882",
+    "mpn": "PESD5V0S1UL,315"
+  },
+  "R64": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100R"
+  },
+  "R65": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D12": {
+    "file": "part_Diode_SMD_D_SOD-882_package_08075.step",
+    "rotation": 90,
+    "footprint": "Diode_SMD:D_SOD-882",
+    "mpn": "PESD5V0S1UL,315"
+  },
+  "R66": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100R"
+  },
+  "R67": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D13": {
+    "file": "part_Diode_SMD_D_SOD-882_package_08075.step",
+    "rotation": 90,
+    "footprint": "Diode_SMD:D_SOD-882",
+    "mpn": "PESD5V0S1UL,315"
+  },
+  "R68": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100R"
+  },
+  "R69": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D14": {
+    "file": "part_Diode_SMD_D_SOD-882_package_08075.step",
+    "rotation": 90,
+    "footprint": "Diode_SMD:D_SOD-882",
+    "mpn": "PESD5V0S1UL,315"
+  },
+  "R70": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100R"
+  },
+  "R71": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D15": {
+    "file": "part_Diode_SMD_D_SOD-882_package_08075.step",
+    "rotation": 90,
+    "footprint": "Diode_SMD:D_SOD-882",
+    "mpn": "PESD5V0S1UL,315"
+  },
+  "R72": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100R"
+  },
+  "R73": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D16": {
+    "file": "part_Diode_SMD_D_SOD-882_package_08075.step",
+    "rotation": 90,
+    "footprint": "Diode_SMD:D_SOD-882",
+    "mpn": "PESD5V0S1UL,315"
+  },
+  "ULOG": {
+    "file": "part_Package_SO_TSSOP-20_4_4x6_5mm_P0_65mm_package_a7738.step",
+    "rotation": 0,
+    "footprint": "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm",
+    "mpn": "SN74LVC244APWR"
+  },
+  "C50": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "JUSB": {
+    "file": "connector_usb.step",
+    "rotation": 0,
+    "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+    "mpn": "USB4105-GF-A-060"
+  },
+  "UUSB": {
+    "file": "part_Package_QFP_LQFP-48_7x7mm_P0_5mm_package_e4a23.step",
+    "rotation": 0,
+    "footprint": "Package_QFP:LQFP-48_7x7mm_P0.5mm",
+    "mpn": "FT232HL-REEL"
+  },
+  "R74": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 0R"
+  },
+  "R75": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 12k 1%"
+  },
+  "C51": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C52": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C53": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C54": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C55": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C56": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 4.7uF"
+  },
+  "R76": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 10k"
+  },
+  "XUSB": {
+    "file": "part_Crystal_Crystal_SMD_3225-4Pin_3_2x2_5mm_package_dea22.step",
+    "rotation": 0,
+    "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    "mpn": "ABM8-12.000MHZ-B2-T"
+  },
+  "C57": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 18pF"
+  },
+  "C58": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 18pF"
+  },
+  "UEE": {
+    "file": "part_Package_SO_SOIC-8_3_9x4_9mm_P1_27mm_package_c0576.step",
+    "rotation": 0,
+    "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "mpn": "93LC66BT-I/SN"
+  },
+  "R77": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 0R"
+  },
+  "R78": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 2.2k"
+  },
+  "C59": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "D17": {
+    "file": "part_Diode_SMD_D_SOD-882_package_08075.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-882",
+    "mpn": "PESD5V0S1UL,315"
+  },
+  "D18": {
+    "file": "part_Diode_SMD_D_SOD-882_package_08075.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-882",
+    "mpn": "PESD5V0S1UL,315"
+  },
+  "UAON": {
+    "file": "part_Package_TO_SOT_SMD_SOT-23-5_package_14cc2.step",
+    "rotation": 0,
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "mpn": "TLV75533PDBVR"
+  },
+  "C60": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 1uF"
+  },
+  "C61": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 1uF"
+  },
+  "UCC": {
+    "file": "part_Package_DFN_QFN_Texas_X2QFN-12_1_6x1_6mm_P0_4mm_package_c3b1f.step",
+    "rotation": 0,
+    "footprint": "Package_DFN_QFN:Texas_X2QFN-12_1.6x1.6mm_P0.4mm",
+    "mpn": "TUSB320IRWBR"
+  },
+  "R79": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 900k"
+  },
+  "R80": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 4.7k"
+  },
+  "R81": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 4.7k"
+  },
+  "R82": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 4.7k"
+  },
+  "C62": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "UPOWER": {
+    "file": "part_Package_SO_SOIC-14_3_9x8_7mm_P1_27mm_package_04934.step",
+    "rotation": 0,
+    "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+    "mpn": "ATTINY1604-SSNR"
+  },
+  "R83": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "C63": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "JUPDI": {
+    "file": "part_Connector_PinHeader_2_54mm_PinHeader_1x03_P2_54mm_Vertical_package_9f782.step",
+    "rotation": 0,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "mpn": "Samtec TSW-103-07-G-S"
+  },
+  "USW": {
+    "file": "part_Package_TO_SOT_SMD_SOT-23-6_package_8372b.step",
+    "rotation": 0,
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "mpn": "TPS22917DBVR"
+  },
+  "C64": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 10nF"
+  },
+  "C65": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 10uF"
+  },
+  "UP3V3": {
+    "file": "part_Package_DFN_QFN_WQFN-16-1EP_3x3mm_P0_5mm_EP1_68x1_68mm_package_6aaa5.step",
+    "rotation": 0,
+    "footprint": "Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+    "mpn": "TPS62130RGTR"
+  },
+  "L1": {
+    "file": "part_Inductor_SMD_L_Coilcraft_XAL4020-XXX_package_87a0b.step",
+    "rotation": 0,
+    "footprint": "Inductor_SMD:L_Coilcraft_XAL4020-XXX",
+    "mpn": "Coilcraft XAL4020-222MEC"
+  },
+  "C66": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 10uF"
+  },
+  "C67": {
+    "file": "part_1206_C_6772e.step",
+    "rotation": 0,
+    "footprint": "1206",
+    "mpn": "Murata GRM188 series; 22uF"
+  },
+  "R84": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 312k"
+  },
+  "R85": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "C68": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 3.3nF"
+  },
+  "UP2V5": {
+    "file": "part_Package_DFN_QFN_WQFN-16-1EP_3x3mm_P0_5mm_EP1_68x1_68mm_package_6aaa5.step",
+    "rotation": 0,
+    "footprint": "Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+    "mpn": "TPS62130RGTR"
+  },
+  "L2": {
+    "file": "part_Inductor_SMD_L_Coilcraft_XAL4020-XXX_package_87a0b.step",
+    "rotation": 0,
+    "footprint": "Inductor_SMD:L_Coilcraft_XAL4020-XXX",
+    "mpn": "Coilcraft XAL4020-222MEC"
+  },
+  "C69": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 10uF"
+  },
+  "C70": {
+    "file": "part_1206_C_6772e.step",
+    "rotation": 0,
+    "footprint": "1206",
+    "mpn": "Murata GRM188 series; 22uF"
+  },
+  "R86": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 212k"
+  },
+  "R87": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "C71": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 3.3nF"
+  },
+  "UD1V8": {
+    "file": "part_Package_DFN_QFN_WQFN-16-1EP_3x3mm_P0_5mm_EP1_68x1_68mm_package_6aaa5.step",
+    "rotation": 0,
+    "footprint": "Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+    "mpn": "TPS62130RGTR"
+  },
+  "L3": {
+    "file": "part_Inductor_SMD_L_Coilcraft_XAL4020-XXX_package_87a0b.step",
+    "rotation": 0,
+    "footprint": "Inductor_SMD:L_Coilcraft_XAL4020-XXX",
+    "mpn": "Coilcraft XAL4020-222MEC"
+  },
+  "C72": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 10uF"
+  },
+  "C73": {
+    "file": "part_1206_C_6772e.step",
+    "rotation": 0,
+    "footprint": "1206",
+    "mpn": "Murata GRM188 series; 22uF"
+  },
+  "R88": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 125k"
+  },
+  "R89": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "C74": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 3.3nF"
+  },
+  "UCORE1V1": {
+    "file": "part_Package_DFN_QFN_WQFN-16-1EP_3x3mm_P0_5mm_EP1_68x1_68mm_package_6aaa5.step",
+    "rotation": 0,
+    "footprint": "Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+    "mpn": "TPS62130RGTR"
+  },
+  "L4": {
+    "file": "part_Inductor_SMD_L_Coilcraft_XAL4020-XXX_package_87a0b.step",
+    "rotation": 0,
+    "footprint": "Inductor_SMD:L_Coilcraft_XAL4020-XXX",
+    "mpn": "Coilcraft XAL4020-222MEC"
+  },
+  "C75": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 10uF"
+  },
+  "C76": {
+    "file": "part_1206_C_6772e.step",
+    "rotation": 0,
+    "footprint": "1206",
+    "mpn": "Murata GRM188 series; 22uF"
+  },
+  "R90": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 37.4k"
+  },
+  "R91": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "C77": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 3.3nF"
+  },
+  "UADCLDO": {
+    "file": "part_Package_TO_SOT_SMD_SOT-23-5_package_14cc2.step",
+    "rotation": 0,
+    "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "mpn": "TPS7A2018PDBVR"
+  },
+  "C78": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 1uF"
+  },
+  "C79": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 1uF"
+  },
+  "UNEG4": {
+    "file": "part_Package_DFN_QFN_WDFN-8-1EP_2x2mm_P0_5mm_EP0_8x1_2mm_package_8f033.step",
+    "rotation": 0,
+    "footprint": "Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm",
+    "mpn": "LM27761DSGR"
+  },
+  "C80": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 4.7uF"
+  },
+  "C81": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 4.7uF"
+  },
+  "C82": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 1uF"
+  },
+  "C83": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 4.7uF"
+  },
+  "R92": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 226k"
+  },
+  "R93": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "UNEG25": {
+    "file": "part_Package_DFN_QFN_WDFN-8-1EP_2x2mm_P0_5mm_EP0_8x1_2mm_package_8f033.step",
+    "rotation": 0,
+    "footprint": "Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm",
+    "mpn": "LM27761DSGR"
+  },
+  "C84": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 4.7uF"
+  },
+  "C85": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 4.7uF"
+  },
+  "C86": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 1uF"
+  },
+  "C87": {
+    "file": "part_0805_C_a2430.step",
+    "rotation": 0,
+    "footprint": "0805",
+    "mpn": "Murata GRM188 series; 4.7uF"
+  },
+  "R94": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 105k"
+  },
+  "R95": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "JCOM": {
+    "file": "connector_banana_JCOM.step",
+    "rotation": 0,
+    "footprint": "Connector:Banana_Cliff_FCR7350B_S16N-PC_Horizontal",
+    "mpn": "FCR7350B"
+  },
+  "JV": {
+    "file": "connector_banana_JV.step",
+    "rotation": 0,
+    "footprint": "Connector:Banana_Cliff_FCR7350R_S16N-PC_Horizontal",
+    "mpn": "FCR7350R"
+  },
+  "JMA": {
+    "file": "connector_banana_JMA.step",
+    "rotation": 0,
+    "footprint": "Connector:Banana_Cliff_FCR7350Y_S16N-PC_Horizontal",
+    "mpn": "FCR7350Y"
+  },
+  "KDMMV": {
+    "file": "part_Relay_SMD_Relay_DPDT_Omron_G6K-2F-Y_package_a5d9a.step",
+    "rotation": 0,
+    "footprint": "Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y",
+    "mpn": "G6K-2F-Y DC5"
+  },
+  "Q5": {
+    "file": "part_Package_TO_SOT_SMD_SOT-23_package_fd357.step",
+    "rotation": 0,
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "mpn": "2N7002,215"
+  },
+  "R96": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D19": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "1N4148WS-7-F"
+  },
+  "R97": {
+    "file": "part_1206_R_36050.step",
+    "rotation": 0,
+    "footprint": "1206",
+    "mpn": "Yageo RC0603FR series; 909k"
+  },
+  "R98": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "R99": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 1k"
+  },
+  "C88": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 10nF"
+  },
+  "D20": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "BAV21WS-7-F"
+  },
+  "D21": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "BAV21WS-7-F"
+  },
+  "KDMMR": {
+    "file": "part_Relay_SMD_Relay_DPDT_Omron_G6K-2F-Y_package_a5d9a.step",
+    "rotation": 0,
+    "footprint": "Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y",
+    "mpn": "G6K-2F-Y DC5"
+  },
+  "Q6": {
+    "file": "part_Package_TO_SOT_SMD_SOT-23_package_fd357.step",
+    "rotation": 0,
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "mpn": "2N7002,215"
+  },
+  "R100": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k"
+  },
+  "D22": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "1N4148WS-7-F"
+  },
+  "R101": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 1k 0.1%"
+  },
+  "R102": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 100k 0.1%"
+  },
+  "R103": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 10k"
+  },
+  "C89": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 10nF"
+  },
+  "D23": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "BAV21WS-7-F"
+  },
+  "D24": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "BAV21WS-7-F"
+  },
+  "F1": {
+    "file": "part_1206_F_dfce1.step",
+    "rotation": 0,
+    "footprint": "1206",
+    "mpn": "0466.125NRHF (verify interrupt rating)"
+  },
+  "RSHUNT": {
+    "file": "part_2512_R_9124b.step",
+    "rotation": 0,
+    "footprint": "2512",
+    "mpn": "Vishay PCNM2512E10R0BST5"
+  },
+  "R104": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 1k"
+  },
+  "C90": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 10nF"
+  },
+  "D25": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "BAV21WS-7-F"
+  },
+  "D26": {
+    "file": "part_Diode_SMD_D_SOD-323_package_e0ffd.step",
+    "rotation": 0,
+    "footprint": "Diode_SMD:D_SOD-323",
+    "mpn": "BAV21WS-7-F"
+  },
+  "UREF": {
+    "file": "part_Package_TO_SOT_SMD_SOT-23_package_fd357.step",
+    "rotation": 0,
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "mpn": "REF3020AIDBZR"
+  },
+  "C91": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C92": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 1uF"
+  },
+  "UDMM": {
+    "file": "part_Package_SO_TSSOP-16_4_4x5mm_P0_65mm_package_ffe65.step",
+    "rotation": 0,
+    "footprint": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "mpn": "ADS1220IPWR"
+  },
+  "C93": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "C94": {
+    "file": "part_0603_C_494c9.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Murata GRM188 series; 100nF"
+  },
+  "JCOMP": {
+    "file": "part_Connector_PinHeader_2_54mm_PinHeader_1x02_P2_54mm_Vertical_package_77dc6.step",
+    "rotation": 90,
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "mpn": "Samtec TSW-102-07-G-S"
+  },
+  "R105": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 0,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 1k"
+  },
+  "R106": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 330R"
+  },
+  "LED1": {
+    "file": "part_LED_SMD_LED_0603_1608Metric_package_d708e.step",
+    "rotation": 0,
+    "footprint": "LED_SMD:LED_0603_1608Metric",
+    "mpn": "LTST-C190KGKT"
+  },
+  "R107": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 330R"
+  },
+  "LED2": {
+    "file": "part_LED_SMD_LED_0603_1608Metric_package_d708e.step",
+    "rotation": 0,
+    "footprint": "LED_SMD:LED_0603_1608Metric",
+    "mpn": "LTST-C190KGKT"
+  },
+  "R108": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 330R"
+  },
+  "LED3": {
+    "file": "part_LED_SMD_LED_0603_1608Metric_package_d708e.step",
+    "rotation": 0,
+    "footprint": "LED_SMD:LED_0603_1608Metric",
+    "mpn": "LTST-C190KGKT"
+  },
+  "R109": {
+    "file": "part_0603_R_c3d99.step",
+    "rotation": 90,
+    "footprint": "0603",
+    "mpn": "Yageo RC0603FR series; 330R"
+  },
+  "LED4": {
+    "file": "part_LED_SMD_LED_0603_1608Metric_package_d708e.step",
+    "rotation": 0,
+    "footprint": "LED_SMD:LED_0603_1608Metric",
+    "mpn": "LTST-C190KGKT"
+  }
+}

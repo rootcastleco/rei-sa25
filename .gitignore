@@ -1,0 +1,23 @@
+# KiCad temporary & backup files
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+*-save.kicad_pcb
+fp-info-cache
+_render_*.kicad_pcb
+
+# Node / tscircuit build artifacts
+node_modules/
+.tscircuit/
+dist/
+
+# Python caches
+__pycache__/
+*.pyc
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

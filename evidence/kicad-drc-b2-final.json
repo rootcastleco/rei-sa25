@@ -1,0 +1,2568 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-25T06:48:28",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "REI-SA25_B2_final.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 65 [GND] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 77.25,
+                        "y": 100.6625
+                    },
+                    "uuid": "fb171556-2dbf-42d1-b0f2-7ebd8c9ebab5"
+                },
+                {
+                    "description": "Pad 75 [GND] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 82.6625,
+                        "y": 97.75
+                    },
+                    "uuid": "6372ccc2-4f6b-4815-a3ca-f9780b88e051"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 13 [FIFO_D0] of UUSB on F.Cu",
+                    "pos": {
+                        "x": 33.25,
+                        "y": 100.1625
+                    },
+                    "uuid": "b00274f0-84a1-4e1c-807b-33ace710009e"
+                },
+                {
+                    "description": "Pad 67 [FIFO_D0] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 78.25,
+                        "y": 100.6625
+                    },
+                    "uuid": "ee68921a-7633-4cb4-9c4f-c2c3afa9555c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 15 [FIFO_D2] of UUSB on F.Cu",
+                    "pos": {
+                        "x": 34.25,
+                        "y": 100.1625
+                    },
+                    "uuid": "c4063f05-5837-4e67-bb0a-f8e69825eeca"
+                },
+                {
+                    "description": "Pad 69 [FIFO_D2] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 79.25,
+                        "y": 100.6625
+                    },
+                    "uuid": "7a6830f5-c309-41fa-aae0-671adb6d4a16"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 16 [FIFO_D3] of UUSB on F.Cu",
+                    "pos": {
+                        "x": 34.75,
+                        "y": 100.1625
+                    },
+                    "uuid": "e23c6bd1-5614-4697-87ef-88c27f6b57b9"
+                },
+                {
+                    "description": "Pad 71 [FIFO_D3] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 80.25,
+                        "y": 100.6625
+                    },
+                    "uuid": "39be1d05-5bc6-4dc1-9b6a-4264fa6a19d1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 17 [FIFO_D4] of UUSB on F.Cu",
+                    "pos": {
+                        "x": 35.25,
+                        "y": 100.1625
+                    },
+                    "uuid": "44e7875b-71c3-4fb9-a7e0-0c709454a495"
+                },
+                {
+                    "description": "Pad 72 [FIFO_D4] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 80.75,
+                        "y": 100.6625
+                    },
+                    "uuid": "cfaf195f-7b12-4611-9971-a07683f6b9ae"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 18 [FIFO_D5] of UUSB on F.Cu",
+                    "pos": {
+                        "x": 35.75,
+                        "y": 100.1625
+                    },
+                    "uuid": "7a96bc36-bbfc-4432-8deb-c8adf6637d00"
+                },
+                {
+                    "description": "Pad 73 [FIFO_D5] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 82.6625,
+                        "y": 98.75
+                    },
+                    "uuid": "a32d8129-27f3-474c-8c0c-dbaafff8896b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 21 [FIFO_RXF_N] of UUSB on F.Cu",
+                    "pos": {
+                        "x": 37.25,
+                        "y": 100.1625
+                    },
+                    "uuid": "7e330e45-694b-4402-8587-cd25220432ff"
+                },
+                {
+                    "description": "Pad 77 [FIFO_RXF_N] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 82.6625,
+                        "y": 96.75
+                    },
+                    "uuid": "2fd3a1f8-03b1-4b10-adc8-aea31f3dd205"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 25 [FIFO_TXE_N] of UUSB on F.Cu",
+                    "pos": {
+                        "x": 40.1625,
+                        "y": 98.75
+                    },
+                    "uuid": "8b08ac7e-9703-482e-a190-d9d15313f6e2"
+                },
+                {
+                    "description": "Pad 78 [FIFO_TXE_N] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 82.6625,
+                        "y": 96.25
+                    },
+                    "uuid": "36fd308f-238f-4c4c-b97f-8f4c4448fdb6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 26 [FIFO_RD_N] of UUSB on F.Cu",
+                    "pos": {
+                        "x": 40.1625,
+                        "y": 98.25
+                    },
+                    "uuid": "1495f618-8d64-416c-9fef-f8eb8ee8eb6e"
+                },
+                {
+                    "description": "Pad 79 [FIFO_RD_N] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 82.6625,
+                        "y": 95.75
+                    },
+                    "uuid": "3f42f20b-cea8-4944-941b-b1b21b3f9ce5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 27 [FIFO_WR_N] of UUSB on F.Cu",
+                    "pos": {
+                        "x": 40.1625,
+                        "y": 97.75
+                    },
+                    "uuid": "9bfc4476-d215-46f9-86ff-0178b339aa1b"
+                },
+                {
+                    "description": "Pad 80 [FIFO_WR_N] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 82.6625,
+                        "y": 95.25
+                    },
+                    "uuid": "382a3849-6468-46f4-b84e-d25b76c674b4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 29 [FIFO_CLK] of UUSB on F.Cu",
+                    "pos": {
+                        "x": 40.1625,
+                        "y": 96.75
+                    },
+                    "uuid": "eab4b69c-85b4-4670-bde1-ef18585224b1"
+                },
+                {
+                    "description": "Pad 90 [FIFO_CLK] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 82.6625,
+                        "y": 90.25
+                    },
+                    "uuid": "b0c234ca-a8c3-4b48-9f57-97bfee929c6b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [N2V5] on F.Cu, length 3.3941 mm",
+                    "pos": {
+                        "x": 135.2,
+                        "y": 76.4
+                    },
+                    "uuid": "244e5b94-f434-4bc0-a96f-e27ca955664e"
+                },
+                {
+                    "description": "Track [N2V5] on F.Cu, length 2.4042 mm",
+                    "pos": {
+                        "x": 62.2,
+                        "y": 67.4
+                    },
+                    "uuid": "8d6c2c1e-5728-4d19-9f7a-91a34e5d941f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 14 [CORE1V1] of UCORE1V1 on F.Cu",
+                    "pos": {
+                        "x": 140.25,
+                        "y": 101.542499
+                    },
+                    "uuid": "935ce7ff-5299-4f52-a34b-2c78b8e6b103"
+                },
+                {
+                    "description": "Track [CORE1V1] on F.Cu, length 0.8000 mm",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 84.2
+                    },
+                    "uuid": "1f9e111f-03f0-4ec6-ac06-f2b959b2b07c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [P3V3] on F.Cu, length 0.9000 mm",
+                    "pos": {
+                        "x": 61.3,
+                        "y": 85.3
+                    },
+                    "uuid": "4e94f262-6618-49ab-9f6e-a4a40cf25e2b"
+                },
+                {
+                    "description": "Track [P3V3] on F.Cu, length 0.5000 mm",
+                    "pos": {
+                        "x": 34.9,
+                        "y": 78.9
+                    },
+                    "uuid": "a1a8eedd-0e55-4ac4-9cac-93d28559c7fd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 43 [P3V3] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 66.25,
+                        "y": 100.6625
+                    },
+                    "uuid": "d1988012-b161-448f-b3a0-1c5e39df7586"
+                },
+                {
+                    "description": "Track [P3V3] on F.Cu, length 0.2250 mm",
+                    "pos": {
+                        "x": 76.6,
+                        "y": 95.775
+                    },
+                    "uuid": "41db512c-23f0-4ce9-804b-73e38b6d7c06"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [P3V3] on F.Cu, length 1.8000 mm",
+                    "pos": {
+                        "x": 100.2,
+                        "y": 45.0
+                    },
+                    "uuid": "747b41b1-885a-481f-881f-3c2d79f2291d"
+                },
+                {
+                    "description": "Track [P3V3] on F.Cu, length 2.7000 mm",
+                    "pos": {
+                        "x": 89.7,
+                        "y": 74.2
+                    },
+                    "uuid": "aeff9dc9-900d-413e-bc47-739bba1cf09d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 14 [P3V3] of UP3V3 on F.Cu",
+                    "pos": {
+                        "x": 115.25,
+                        "y": 89.5425
+                    },
+                    "uuid": "50b9dd25-a18b-4901-8d66-666586b77123"
+                },
+                {
+                    "description": "Track [P3V3] on F.Cu, length 0.6000 mm",
+                    "pos": {
+                        "x": 117.2,
+                        "y": 95.0
+                    },
+                    "uuid": "b958f944-6af8-4a1e-9fc8-27e26e0673c0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [P3V3] on F.Cu, length 2.3000 mm",
+                    "pos": {
+                        "x": 122.2,
+                        "y": 91.0
+                    },
+                    "uuid": "15b863e9-5553-477a-b6f7-9c9b9400346d"
+                },
+                {
+                    "description": "Pad 13 [P3V3] of UDMM on F.Cu",
+                    "pos": {
+                        "x": 172.8625,
+                        "y": 74.675
+                    },
+                    "uuid": "95abeb2a-4792-4fb6-8d78-bdff99a08f82"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ADC_1V8] on F.Cu, length 0.5000 mm",
+                    "pos": {
+                        "x": 53.4,
+                        "y": 82.8
+                    },
+                    "uuid": "7a11a3dc-dc5c-4841-8d08-bbb7e71c29cc"
+                },
+                {
+                    "description": "Pad 22 [ADC_1V8] of UADC on F.Cu",
+                    "pos": {
+                        "x": 47.75,
+                        "y": 83.4
+                    },
+                    "uuid": "d3ff93bc-ed59-4905-86b1-066d5669619e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ADC_1V8] on F.Cu, length 0.8000 mm",
+                    "pos": {
+                        "x": 86.1,
+                        "y": 63.0
+                    },
+                    "uuid": "8c120189-679b-479d-a4b2-1887321dde5c"
+                },
+                {
+                    "description": "Pad 34 [ADC_1V8] of UADC on F.Cu",
+                    "pos": {
+                        "x": 53.4,
+                        "y": 82.25
+                    },
+                    "uuid": "7ff6eb52-54ed-486e-9b4f-d2c40e923b0f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 14 [P2V5] of UP2V5 on F.Cu",
+                    "pos": {
+                        "x": 140.25,
+                        "y": 89.5425
+                    },
+                    "uuid": "1d0e4b42-f099-4d97-8f8b-b002bf19a6e0"
+                },
+                {
+                    "description": "Track [P2V5] on F.Cu, length 0.6000 mm",
+                    "pos": {
+                        "x": 142.2,
+                        "y": 95.0
+                    },
+                    "uuid": "7751274d-2b2c-436d-8330-0b8cf0d785f0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 14 [P2V5] of UP2V5 on F.Cu",
+                    "pos": {
+                        "x": 140.25,
+                        "y": 89.5425
+                    },
+                    "uuid": "1d0e4b42-f099-4d97-8f8b-b002bf19a6e0"
+                },
+                {
+                    "description": "Track [P2V5] on F.Cu, length 0.8000 mm",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 85.8
+                    },
+                    "uuid": "7354af10-98ae-47eb-a60f-9e32ff8c994a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 137 [D1V8] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 66.75,
+                        "y": 79.3375
+                    },
+                    "uuid": "15e06b58-4c01-48be-b23b-e633d6fed672"
+                },
+                {
+                    "description": "Track [D1V8] on F.Cu, length 0.8000 mm",
+                    "pos": {
+                        "x": 74.2,
+                        "y": 79.3
+                    },
+                    "uuid": "a3cc2da2-4c20-4178-ab1e-445bd6b7972a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 137 [D1V8] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 66.75,
+                        "y": 79.3375
+                    },
+                    "uuid": "15e06b58-4c01-48be-b23b-e633d6fed672"
+                },
+                {
+                    "description": "Track [D1V8] on F.Cu, length 5.4000 mm",
+                    "pos": {
+                        "x": 55.9,
+                        "y": 77.4
+                    },
+                    "uuid": "7d765c3c-d886-4a63-a8b8-0d7ba417a77f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [D1V8] on F.Cu, length 0.8000 mm",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 84.2
+                    },
+                    "uuid": "3f950806-ff12-413f-be39-6c2c44c11de5"
+                },
+                {
+                    "description": "Track [D1V8] on In3.Cu, length 1.7819 mm",
+                    "pos": {
+                        "x": 116.5,
+                        "y": 102.66
+                    },
+                    "uuid": "c45f168f-ffde-40e9-986e-4fcb51a89cf3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [ADC_B0] of R35 on F.Cu",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 93.0
+                    },
+                    "uuid": "a88f6f01-5c60-462c-88bd-ad0600bd4637"
+                },
+                {
+                    "description": "Pad 124 [ADC_B0] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 73.25,
+                        "y": 79.3375
+                    },
+                    "uuid": "ed1da054-f7b6-4208-903b-680765af840b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [A_AC_SEL] on F.Cu, length 4.1000 mm",
+                    "pos": {
+                        "x": 33.7,
+                        "y": 39.9
+                    },
+                    "uuid": "87ea4a5b-1b6a-47bf-91d6-38f5f4bc1f83"
+                },
+                {
+                    "description": "Pad 1 [A_AC_SEL] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 81.25
+                    },
+                    "uuid": "9e507a38-f9f7-439d-ab9a-5a95c18eac80"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [A_RANGE_SEL] on F.Cu, length 0.5000 mm",
+                    "pos": {
+                        "x": 47.7,
+                        "y": 51.0
+                    },
+                    "uuid": "ab437400-e08d-4f2b-a441-31d545674218"
+                },
+                {
+                    "description": "Pad 2 [A_RANGE_SEL] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 81.75
+                    },
+                    "uuid": "eeefbc2a-cf27-42af-b155-a2964fc04d8c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [B_AC_SEL] of R12 on F.Cu",
+                    "pos": {
+                        "x": 63.7,
+                        "y": 44.0
+                    },
+                    "uuid": "471cb50e-6460-47c2-8d79-e7b1ff508dff"
+                },
+                {
+                    "description": "Pad 3 [B_AC_SEL] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 82.25
+                    },
+                    "uuid": "b9cc418c-41fb-4c3c-8ab8-303a2c680180"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [B_RANGE_SEL] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 82.75
+                    },
+                    "uuid": "429a5af6-9078-4e10-9ad5-3fc1463f66aa"
+                },
+                {
+                    "description": "Track [B_RANGE_SEL] on F.Cu, length 0.5000 mm",
+                    "pos": {
+                        "x": 77.7,
+                        "y": 51.0
+                    },
+                    "uuid": "04154867-c470-41d5-90e6-f9dcb67ef466"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [DMM_SCLK] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 83.25
+                    },
+                    "uuid": "84b0ab54-ec0b-4aad-a43f-46a2aed6f832"
+                },
+                {
+                    "description": "Pad 1 [DMM_SCLK] of UDMM on F.Cu",
+                    "pos": {
+                        "x": 167.1375,
+                        "y": 72.725
+                    },
+                    "uuid": "a2404bd8-86fd-4070-8554-2f4b1440e47f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [DMM_CS_N] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 83.75
+                    },
+                    "uuid": "4272a777-ba97-4849-8bc6-7d8fafb1611b"
+                },
+                {
+                    "description": "Pad 2 [DMM_CS_N] of UDMM on F.Cu",
+                    "pos": {
+                        "x": 167.1375,
+                        "y": 73.375
+                    },
+                    "uuid": "977df50d-4399-4f0a-a39c-b0f47b33c485"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [DMM_DIN] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 84.25
+                    },
+                    "uuid": "5f955c54-4588-4e25-92cb-43d9110f744d"
+                },
+                {
+                    "description": "Pad 16 [DMM_DIN] of UDMM on F.Cu",
+                    "pos": {
+                        "x": 172.8625,
+                        "y": 72.725
+                    },
+                    "uuid": "6ea93d24-125d-487b-861e-3145bbeae05e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 10 [DMM_DOUT] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 85.75
+                    },
+                    "uuid": "85d8a6e4-de16-4044-8d47-b38c8b48517b"
+                },
+                {
+                    "description": "Pad 15 [DMM_DOUT] of UDMM on F.Cu",
+                    "pos": {
+                        "x": 172.8625,
+                        "y": 73.375
+                    },
+                    "uuid": "b9220128-4cbb-4bec-ba98-5fd42301630f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 11 [DMM_DRDY_N] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 86.25
+                    },
+                    "uuid": "5b763837-9d2c-4ba6-bd12-d7029bc0a46c"
+                },
+                {
+                    "description": "Pad 14 [DMM_DRDY_N] of UDMM on F.Cu",
+                    "pos": {
+                        "x": 172.8625,
+                        "y": 74.025
+                    },
+                    "uuid": "9dc04169-7133-4084-b28e-02def3ab0645"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 12 [DMM_OHM_SEL] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 86.75
+                    },
+                    "uuid": "53c75dda-0acb-4fb5-8633-e7c809853b81"
+                },
+                {
+                    "description": "Pad 1 [DMM_OHM_SEL] of R96 on F.Cu",
+                    "pos": {
+                        "x": 161.2,
+                        "y": 53.0
+                    },
+                    "uuid": "505bb2f4-5afd-461c-a18d-22a2996aaae2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [DMM_RNG_SEL] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 178.0625,
+                        "y": 56.05
+                    },
+                    "uuid": "93b3d1dc-3bf6-49cc-8e03-9006c3c3c9f0"
+                },
+                {
+                    "description": "Pad 13 [DMM_RNG_SEL] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 87.25
+                    },
+                    "uuid": "fd4709f9-e4a3-4dfe-825b-96479aa8217e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 14 [COMP_PWM] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 87.75
+                    },
+                    "uuid": "cd3d5cc5-24ba-4102-8e6a-faf388539bd9"
+                },
+                {
+                    "description": "Pad 1 [COMP_PWM] of R105 on F.Cu",
+                    "pos": {
+                        "x": 78.2,
+                        "y": 18.0
+                    },
+                    "uuid": "722d8add-f77c-4f17-962b-5bc6531e3c3b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 18 [LOGIC0] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 89.75
+                    },
+                    "uuid": "ed7d0449-fdee-47c6-b12d-2d5cb4de27e8"
+                },
+                {
+                    "description": "Pad 18 [LOGIC0] of ULOG on F.Cu",
+                    "pos": {
+                        "x": 97.8625,
+                        "y": 42.375
+                    },
+                    "uuid": "c4fb2eae-8213-4400-b88f-222107805a17"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 19 [LOGIC1] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 90.25
+                    },
+                    "uuid": "e0aa0769-a971-43a6-9d70-64b0befa967b"
+                },
+                {
+                    "description": "Pad 16 [LOGIC1] of ULOG on F.Cu",
+                    "pos": {
+                        "x": 97.8625,
+                        "y": 43.675
+                    },
+                    "uuid": "5df5a009-c531-46ce-b40b-ab40c780275e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 22 [LOGIC2] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 91.75
+                    },
+                    "uuid": "a9d61a73-f8d0-40bc-bfea-d4f385c20a81"
+                },
+                {
+                    "description": "Pad 14 [LOGIC2] of ULOG on F.Cu",
+                    "pos": {
+                        "x": 97.8625,
+                        "y": 44.975
+                    },
+                    "uuid": "ba7db742-f044-47cc-a467-62898e58b347"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 23 [LOGIC3] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 92.25
+                    },
+                    "uuid": "9672e9a7-74e3-4b6c-982c-e7720cf88e49"
+                },
+                {
+                    "description": "Pad 12 [LOGIC3] of ULOG on F.Cu",
+                    "pos": {
+                        "x": 97.8625,
+                        "y": 46.275
+                    },
+                    "uuid": "920a711c-7aab-44ad-8f29-00c026b95f0c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 24 [LOGIC4] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 92.75
+                    },
+                    "uuid": "023218b4-032f-43c7-a918-a4993ffe0d43"
+                },
+                {
+                    "description": "Pad 9 [LOGIC4] of ULOG on F.Cu",
+                    "pos": {
+                        "x": 92.1375,
+                        "y": 46.275
+                    },
+                    "uuid": "a0a52417-b513-48ba-adee-3110d8bd7350"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 25 [LOGIC5] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 93.25
+                    },
+                    "uuid": "7e3c6d88-ea7b-4fc7-9406-820c64265a84"
+                },
+                {
+                    "description": "Pad 7 [LOGIC5] of ULOG on F.Cu",
+                    "pos": {
+                        "x": 92.1375,
+                        "y": 44.975
+                    },
+                    "uuid": "1774aae4-d09f-4d9b-9597-44556e6c6362"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 26 [LOGIC6] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 93.75
+                    },
+                    "uuid": "a292cdea-d682-4937-9487-09d5d032d054"
+                },
+                {
+                    "description": "Pad 5 [LOGIC6] of ULOG on F.Cu",
+                    "pos": {
+                        "x": 92.1375,
+                        "y": 43.675
+                    },
+                    "uuid": "335e8266-add0-4580-a711-358a09837e7d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 27 [LOGIC7] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 94.25
+                    },
+                    "uuid": "c2b2aa0f-1d1b-434b-a752-6f925b925987"
+                },
+                {
+                    "description": "Pad 3 [LOGIC7] of ULOG on F.Cu",
+                    "pos": {
+                        "x": 92.1375,
+                        "y": 42.375
+                    },
+                    "uuid": "5c7d65bd-726f-47ec-a12c-33feeeaddfa1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 28 [LED_ARM] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 94.75
+                    },
+                    "uuid": "df1b1e4b-2e04-4893-8a4a-1514b97c35a7"
+                },
+                {
+                    "description": "Pad 1 [LED_ARM] of R106 on F.Cu",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 27.799999
+                    },
+                    "uuid": "0088c8d2-db3e-4f99-9375-5a3b0de9fca5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 30 [LED_TRIG] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 95.75
+                    },
+                    "uuid": "5ab1412d-de41-449c-9599-40898b5a6d44"
+                },
+                {
+                    "description": "Pad 1 [LED_TRIG] of R107 on F.Cu",
+                    "pos": {
+                        "x": 119.2,
+                        "y": 27.799999
+                    },
+                    "uuid": "3cde4dec-b109-4938-8ff9-f427a7023aca"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 31 [LED_USB] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 96.25
+                    },
+                    "uuid": "fbde9d8b-b661-42f4-b24d-97bfdedb17e1"
+                },
+                {
+                    "description": "Pad 1 [LED_USB] of R108 on F.Cu",
+                    "pos": {
+                        "x": 123.4,
+                        "y": 27.799999
+                    },
+                    "uuid": "e1b7ca59-582b-4d6f-9f42-b58d906e9dba"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 33 [LED_CONT] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 61.3375,
+                        "y": 97.25
+                    },
+                    "uuid": "5b097f02-388b-47ad-a594-ea56a6ba3a8a"
+                },
+                {
+                    "description": "Pad 1 [LED_CONT] of R109 on F.Cu",
+                    "pos": {
+                        "x": 127.1,
+                        "y": 27.799999
+                    },
+                    "uuid": "bc951d5f-ef7a-4790-8270-1ec283bdc689"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 46 [FLASH_MISO] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 67.75,
+                        "y": 100.6625
+                    },
+                    "uuid": "8d9127e3-5575-4068-997b-aead6c762055"
+                },
+                {
+                    "description": "Pad 2 [FLASH_MISO] of UFLASH on F.Cu",
+                    "pos": {
+                        "x": 87.4125,
+                        "y": 74.365
+                    },
+                    "uuid": "1f2389c3-3fea-4859-b601-34405bbf390e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 47 [FLASH_MOSI] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 68.25,
+                        "y": 100.6625
+                    },
+                    "uuid": "ff3c96b7-6fd4-47e6-81d2-2a6ab0fb1ea0"
+                },
+                {
+                    "description": "Pad 5 [FLASH_MOSI] of UFLASH on F.Cu",
+                    "pos": {
+                        "x": 94.5875,
+                        "y": 76.905
+                    },
+                    "uuid": "e630ca16-f5b5-47a8-9b34-d777d1f9fecf"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 48 [FLASH_CS_N] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 68.75,
+                        "y": 100.6625
+                    },
+                    "uuid": "c3f40a3a-05be-4b68-bf49-abd85bf27382"
+                },
+                {
+                    "description": "Pad 1 [FLASH_CS_N] of UFLASH on F.Cu",
+                    "pos": {
+                        "x": 87.4125,
+                        "y": 73.095
+                    },
+                    "uuid": "856c0550-4710-40e1-a10b-042a4a6f3f89"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 54 [FLASH_CLK] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 71.75,
+                        "y": 100.6625
+                    },
+                    "uuid": "a5690ea3-b476-44ee-8ae2-e0485869bcc4"
+                },
+                {
+                    "description": "Pad 6 [FLASH_CLK] of UFLASH on F.Cu",
+                    "pos": {
+                        "x": 94.5875,
+                        "y": 75.635
+                    },
+                    "uuid": "d4ec935e-07aa-4612-8414-67ca99f7dc5f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [ADC_A1] of R24 on F.Cu",
+                    "pos": {
+                        "x": 45.5,
+                        "y": 89.0
+                    },
+                    "uuid": "098ed2a7-199b-4851-8e95-faaadbd842f7"
+                },
+                {
+                    "description": "Pad 111 [ADC_A1] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 79.75,
+                        "y": 79.3375
+                    },
+                    "uuid": "6d20dcc8-80de-4e25-a7bd-420e9b0edff1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [ADC_A6] of R29 on F.Cu",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 91.0
+                    },
+                    "uuid": "199bdcdd-babc-4c85-a81b-9f44dcd13d17"
+                },
+                {
+                    "description": "Pad 116 [ADC_A6] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 77.25,
+                        "y": 79.3375
+                    },
+                    "uuid": "cb914c29-c6af-4577-9213-0fdf1cd71d17"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [ADC_B1] of R36 on F.Cu",
+                    "pos": {
+                        "x": 45.5,
+                        "y": 93.5
+                    },
+                    "uuid": "6027958c-4366-49a4-9db3-c1e9f30512d6"
+                },
+                {
+                    "description": "Pad 125 [ADC_B1] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 72.75,
+                        "y": 79.3375
+                    },
+                    "uuid": "44402b96-4b67-4fff-afb0-5c1663cee15e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [ADC_B2] of R37 on F.Cu",
+                    "pos": {
+                        "x": 48.0,
+                        "y": 93.5
+                    },
+                    "uuid": "1aedd5c3-6740-4a37-9284-54b5963b4689"
+                },
+                {
+                    "description": "Pad 126 [ADC_B2] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 72.25,
+                        "y": 79.3375
+                    },
+                    "uuid": "685800d5-db6c-4c27-9681-369380b80f47"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [ADC_B3] of R38 on F.Cu",
+                    "pos": {
+                        "x": 48.5,
+                        "y": 95.0
+                    },
+                    "uuid": "1a9f6655-4a75-45f3-9a9f-956546841b54"
+                },
+                {
+                    "description": "Pad 127 [ADC_B3] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 71.75,
+                        "y": 79.3375
+                    },
+                    "uuid": "8008f0a5-147f-4941-9605-0cf2c53740ea"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [ADC_B6] of R41 on F.Cu",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 95.0
+                    },
+                    "uuid": "50924965-59cb-4c99-8153-269c398d6852"
+                },
+                {
+                    "description": "Pad 135 [ADC_B6] of UFPGA on F.Cu",
+                    "pos": {
+                        "x": 67.75,
+                        "y": 79.3375
+                    },
+                    "uuid": "6fde4548-4cfe-4529-8bcb-a14c16b942f5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 23 [ADC_VCM] of UADC on F.Cu",
+                    "pos": {
+                        "x": 48.25,
+                        "y": 83.4
+                    },
+                    "uuid": "ff490a29-57c5-4b4a-af7c-a0e4a11cf77e"
+                },
+                {
+                    "description": "Track [ADC_VCM] on F.Cu, length 5.7000 mm",
+                    "pos": {
+                        "x": 45.8,
+                        "y": 72.8
+                    },
+                    "uuid": "de8bde4b-f9d8-412d-bd4b-d6bbd7ef12d9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [ADC_B9_SRC] of UADC on F.Cu",
+                    "pos": {
+                        "x": 44.6,
+                        "y": 79.25
+                    },
+                    "uuid": "7b19ba17-74dd-4e43-9206-64e5bb1024b3"
+                },
+                {
+                    "description": "Pad 1 [ADC_B9_SRC] of R44 on F.Cu",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 96.5
+                    },
+                    "uuid": "6ed8600f-baff-4aab-ad4b-40e1382fe4eb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 11 [ADC_B11_SRC] of UADC on F.Cu",
+                    "pos": {
+                        "x": 44.6,
+                        "y": 80.25
+                    },
+                    "uuid": "60eb29a0-ff1e-4aff-90be-a80cd23cce18"
+                },
+                {
+                    "description": "Pad 1 [ADC_B11_SRC] of R46 on F.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 96.5
+                    },
+                    "uuid": "9ab1c6a1-2f10-48cb-b655-24f41d2042d6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 19 [B_ADC_P] of UADC on F.Cu",
+                    "pos": {
+                        "x": 46.25,
+                        "y": 83.4
+                    },
+                    "uuid": "b488eccf-c891-401f-8696-80c032de82f6"
+                },
+                {
+                    "description": "Track [B_ADC_P] on F.Cu, length 1.9799 mm",
+                    "pos": {
+                        "x": 69.8,
+                        "y": 68.6
+                    },
+                    "uuid": "98e7ed27-3c47-4f39-a3fe-b19db76ae722"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [B_ADC_N] of R22 on F.Cu",
+                    "pos": {
+                        "x": 72.8,
+                        "y": 68.0
+                    },
+                    "uuid": "cbf080cf-942a-4fbe-8f06-3d00dfde72cb"
+                },
+                {
+                    "description": "Pad 20 [B_ADC_N] of UADC on F.Cu",
+                    "pos": {
+                        "x": 46.75,
+                        "y": 83.4
+                    },
+                    "uuid": "37a62cc9-357b-44dc-8912-cbd3422bc837"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 29 [A_ADC_P] of UADC on F.Cu",
+                    "pos": {
+                        "x": 51.25,
+                        "y": 83.4
+                    },
+                    "uuid": "14b58990-b264-4ab9-94e5-7349395baa7c"
+                },
+                {
+                    "description": "Track [A_ADC_P] on F.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 41.2,
+                        "y": 70.0
+                    },
+                    "uuid": "ecfd8af3-ac94-46eb-8a0e-99c0c3f41a50"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [ADC_A6_SRC] of R29 on F.Cu",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 91.0
+                    },
+                    "uuid": "35143fce-8028-4b9a-96fd-fefd07cf51fa"
+                },
+                {
+                    "description": "Pad 50 [ADC_A6_SRC] of UADC on F.Cu",
+                    "pos": {
+                        "x": 52.25,
+                        "y": 74.6
+                    },
+                    "uuid": "eab9119e-7971-473d-8598-b6ef8ac117a5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [N2V5_FLY_M] of C86 on F.Cu",
+                    "pos": {
+                        "x": 139.2,
+                        "y": 69.0
+                    },
+                    "uuid": "dbf7a58d-67ba-46da-98b8-fe84e4bf0ca0"
+                },
+                {
+                    "description": "Pad 7 [N2V5_FLY_M] of UNEG25 on F.Cu",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 72.75
+                    },
+                    "uuid": "9882f978-4f4a-4f39-9e4b-8e155d452f08"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [N2V5_FLY_P] of C86 on F.Cu",
+                    "pos": {
+                        "x": 140.8,
+                        "y": 69.0
+                    },
+                    "uuid": "f7b3cde1-8f45-4969-bd7e-6ebc231e0ffc"
+                },
+                {
+                    "description": "Pad 8 [N2V5_FLY_P] of UNEG25 on F.Cu",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 72.25
+                    },
+                    "uuid": "6566343a-04c5-45fc-92ed-283d4066ad48"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [NEG4_FLY_M] of C82 on F.Cu",
+                    "pos": {
+                        "x": 117.2,
+                        "y": 69.0
+                    },
+                    "uuid": "5777a208-709a-440e-a92d-c1c0998be923"
+                },
+                {
+                    "description": "Pad 7 [NEG4_FLY_M] of UNEG4 on F.Cu",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 72.75
+                    },
+                    "uuid": "e1d0bac6-931d-41ca-bbbf-55e3d95df9e2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [NEG4_FLY_P] of C82 on F.Cu",
+                    "pos": {
+                        "x": 118.8,
+                        "y": 69.0
+                    },
+                    "uuid": "cd7455d3-246f-46c6-aedb-bd9fc66be7da"
+                },
+                {
+                    "description": "Pad 8 [NEG4_FLY_P] of UNEG4 on F.Cu",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 72.25
+                    },
+                    "uuid": "5d4d6e07-07c0-4b72-8f21-e7f49d22be6b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.2121 mm",
+                    "pos": {
+                        "x": 32.65,
+                        "y": 102.825
+                    },
+                    "uuid": "2a3c15da-2103-48e7-b55f-558d03f97d62"
+                },
+                {
+                    "description": "Track [CC1] on F.Cu, length 10.0000 mm",
+                    "pos": {
+                        "x": 34.5,
+                        "y": 102.4
+                    },
+                    "uuid": "cf85d6e4-2131-4ffe-bbb2-562192e7275c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [ADC_1V8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 44.8,
+                        "y": 83.2
+                    },
+                    "uuid": "02b8a9c0-4e0e-4d3b-91ba-05ec91f2f4ab"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.9000 mm",
+                    "pos": {
+                        "x": 45.2,
+                        "y": 83.4
+                    },
+                    "uuid": "8f628ee0-559a-4b60-b3ab-74ed17608619"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [CC_SDA] on F.Cu, length 6.2250 mm",
+                    "pos": {
+                        "x": 13.15,
+                        "y": 106.8
+                    },
+                    "uuid": "d8b8a091-0802-48cc-9ff4-fc222e58a67e"
+                },
+                {
+                    "description": "NPTH pad of H0",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 105.0
+                    },
+                    "uuid": "e2f9de33-1dec-498c-8617-3dc488b5d544"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Track [EE_CS] on F.Cu, length 0.1500 mm",
+                    "pos": {
+                        "x": 34.75,
+                        "y": 92.625
+                    },
+                    "uuid": "20976718-ad7f-4f2c-9592-83a1cd1f5094"
+                },
+                {
+                    "description": "Track [FT3V3] on F.Cu, length 3.1000 mm",
+                    "pos": {
+                        "x": 34.4,
+                        "y": 92.9
+                    },
+                    "uuid": "5857e69c-224f-47f2-929a-f611a97412e7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Track [FT3V3] on F.Cu, length 3.1000 mm",
+                    "pos": {
+                        "x": 34.4,
+                        "y": 92.9
+                    },
+                    "uuid": "5857e69c-224f-47f2-929a-f611a97412e7"
+                },
+                {
+                    "description": "Track [EE_CS] on F.Cu, length 0.7500 mm",
+                    "pos": {
+                        "x": 34.75,
+                        "y": 91.875
+                    },
+                    "uuid": "b63b1c4a-83ef-4233-a16e-b1dab68785d8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Track [CC2] on In2.Cu, length 15.0000 mm",
+                    "pos": {
+                        "x": 36.9,
+                        "y": 101.8
+                    },
+                    "uuid": "1ae9ff95-faff-40ce-bca1-dd64e25f1012"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.2,
+                        "y": 101.4
+                    },
+                    "uuid": "dae34802-a892-4ebf-8a0f-8c00e868df40"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1900 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on F.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 33.7,
+                        "y": 103.9
+                    },
+                    "uuid": "4c287dea-712a-41f6-a8d4-da10992d785f"
+                },
+                {
+                    "description": "NPTH pad of JUSB",
+                    "pos": {
+                        "x": 33.11,
+                        "y": 104.395
+                    },
+                    "uuid": "6632f425-0629-4af4-9741-b625c04353b7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1202 mm)",
+            "items": [
+                {
+                    "description": "Via [CFG2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.8,
+                        "y": 93.8
+                    },
+                    "uuid": "9261a9b8-ea5f-4c31-8f35-5dc5cd02b8da"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.1,
+                        "y": 93.375
+                    },
+                    "uuid": "f517e07e-d2d7-4dd0-aad9-ebb3dff0badc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1202 mm)",
+            "items": [
+                {
+                    "description": "Via [CFG2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.8,
+                        "y": 93.8
+                    },
+                    "uuid": "9261a9b8-ea5f-4c31-8f35-5dc5cd02b8da"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.1,
+                        "y": 93.375
+                    },
+                    "uuid": "f517e07e-d2d7-4dd0-aad9-ebb3dff0badc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1202 mm)",
+            "items": [
+                {
+                    "description": "Via [CFG2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.8,
+                        "y": 93.8
+                    },
+                    "uuid": "9261a9b8-ea5f-4c31-8f35-5dc5cd02b8da"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.1,
+                        "y": 93.375
+                    },
+                    "uuid": "f517e07e-d2d7-4dd0-aad9-ebb3dff0badc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1202 mm)",
+            "items": [
+                {
+                    "description": "Via [CFG2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.8,
+                        "y": 93.8
+                    },
+                    "uuid": "9261a9b8-ea5f-4c31-8f35-5dc5cd02b8da"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.1,
+                        "y": 93.375
+                    },
+                    "uuid": "f517e07e-d2d7-4dd0-aad9-ebb3dff0badc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1202 mm)",
+            "items": [
+                {
+                    "description": "Via [CFG2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.8,
+                        "y": 93.8
+                    },
+                    "uuid": "9261a9b8-ea5f-4c31-8f35-5dc5cd02b8da"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.1,
+                        "y": 93.375
+                    },
+                    "uuid": "f517e07e-d2d7-4dd0-aad9-ebb3dff0badc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1202 mm)",
+            "items": [
+                {
+                    "description": "Via [CFG2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.8,
+                        "y": 93.8
+                    },
+                    "uuid": "9261a9b8-ea5f-4c31-8f35-5dc5cd02b8da"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.1,
+                        "y": 93.375
+                    },
+                    "uuid": "f517e07e-d2d7-4dd0-aad9-ebb3dff0badc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1139 mm)",
+            "items": [
+                {
+                    "description": "Via [CORE1V1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 77.1,
+                        "y": 95.6
+                    },
+                    "uuid": "485e93df-7eac-4349-bd13-d77d53561a7d"
+                },
+                {
+                    "description": "Track [P3V3] on F.Cu, length 4.6669 mm",
+                    "pos": {
+                        "x": 76.6,
+                        "y": 95.55
+                    },
+                    "uuid": "ec3383f8-26f0-4b6d-a108-2f190cad14c5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Track [ADC_B10] on In2.Cu, length 9.2000 mm",
+                    "pos": {
+                        "x": 60.2,
+                        "y": 87.9
+                    },
+                    "uuid": "02057f9b-b88a-4c17-bb9a-6a09a43878a6"
+                },
+                {
+                    "description": "Via [ADC_B4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 59.8,
+                        "y": 87.48
+                    },
+                    "uuid": "c3091f24-9d6f-46fb-852c-a0c9c37f0117"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1280 mm)",
+            "items": [
+                {
+                    "description": "Via [ADC_B4_SRC] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 45.25,
+                        "y": 92.7
+                    },
+                    "uuid": "13ad4296-490b-4470-a136-b828e45f9c7b"
+                },
+                {
+                    "description": "Track [ADC_B8_SRC] on In3.Cu, length 4.4123 mm",
+                    "pos": {
+                        "x": 47.26,
+                        "y": 94.14
+                    },
+                    "uuid": "ef220681-8131-4f71-93d1-62f8c14e27b2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Track [ADC_B2_SRC] on F.Cu, length 1.8000 mm",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 95.3
+                    },
+                    "uuid": "7a75f46c-bbda-405d-8648-a91b67a314ea"
+                },
+                {
+                    "description": "Via [ADC_B7] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 46.6,
+                        "y": 95.1
+                    },
+                    "uuid": "e316d50f-ad5a-4d35-bfd1-eb609a917dc3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1139 mm)",
+            "items": [
+                {
+                    "description": "Track [D1V8] on In2.Cu, length 0.8485 mm",
+                    "pos": {
+                        "x": 45.7,
+                        "y": 74.85
+                    },
+                    "uuid": "75c13688-d161-4e83-bbf9-4a9839f70a0f"
+                },
+                {
+                    "description": "Via [ADC_B0_SRC] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 46.2,
+                        "y": 74.9
+                    },
+                    "uuid": "faa837e6-c3a3-4ed8-b7c8-da92406cbed7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1139 mm)",
+            "items": [
+                {
+                    "description": "Track [A_BUF] on F.Cu, length 2.8638 mm",
+                    "pos": {
+                        "x": 31.9,
+                        "y": 53.55
+                    },
+                    "uuid": "a11b338a-8541-4331-b97d-ae7468162eed"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 30.799999,
+                        "y": 54.1
+                    },
+                    "uuid": "a58ea625-2337-4e02-a742-42dc16ed1e0e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Track [NEG4] on F.Cu, length 1.1000 mm",
+                    "pos": {
+                        "x": 66.5,
+                        "y": 54.0
+                    },
+                    "uuid": "6484ba46-5df9-475f-8ba7-5acd42d30213"
+                },
+                {
+                    "description": "Via [VBUS_SW] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 54.24
+                    },
+                    "uuid": "e8a2c573-6d3a-47d5-8de5-510268e6cc69"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1174 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS_SW] on In2.Cu, length 1.4849 mm",
+                    "pos": {
+                        "x": 115.75,
+                        "y": 89.475
+                    },
+                    "uuid": "648f9172-2b74-40bc-93d1-a28bcbd648d4"
+                },
+                {
+                    "description": "Via [P3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.24,
+                        "y": 89.52
+                    },
+                    "uuid": "8dab8b08-e91d-4f74-8cbe-178a236ef9e1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS_SW] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.75,
+                        "y": 89.475
+                    },
+                    "uuid": "7aaa3577-ce08-4a7c-bfbb-4bc9fc207055"
+                },
+                {
+                    "description": "Via [P3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.24,
+                        "y": 89.52
+                    },
+                    "uuid": "8dab8b08-e91d-4f74-8cbe-178a236ef9e1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS_SW] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.75,
+                        "y": 89.475
+                    },
+                    "uuid": "7aaa3577-ce08-4a7c-bfbb-4bc9fc207055"
+                },
+                {
+                    "description": "Via [P3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.24,
+                        "y": 89.52
+                    },
+                    "uuid": "8dab8b08-e91d-4f74-8cbe-178a236ef9e1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS_SW] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.75,
+                        "y": 89.475
+                    },
+                    "uuid": "7aaa3577-ce08-4a7c-bfbb-4bc9fc207055"
+                },
+                {
+                    "description": "Via [P3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.24,
+                        "y": 89.52
+                    },
+                    "uuid": "8dab8b08-e91d-4f74-8cbe-178a236ef9e1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS_SW] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.75,
+                        "y": 89.475
+                    },
+                    "uuid": "7aaa3577-ce08-4a7c-bfbb-4bc9fc207055"
+                },
+                {
+                    "description": "Via [P3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.24,
+                        "y": 89.52
+                    },
+                    "uuid": "8dab8b08-e91d-4f74-8cbe-178a236ef9e1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS_SW] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.75,
+                        "y": 89.475
+                    },
+                    "uuid": "7aaa3577-ce08-4a7c-bfbb-4bc9fc207055"
+                },
+                {
+                    "description": "Via [P3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.24,
+                        "y": 89.52
+                    },
+                    "uuid": "8dab8b08-e91d-4f74-8cbe-178a236ef9e1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1120 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS_SW] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.75,
+                        "y": 89.475
+                    },
+                    "uuid": "7aaa3577-ce08-4a7c-bfbb-4bc9fc207055"
+                },
+                {
+                    "description": "Via [P3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.24,
+                        "y": 89.52
+                    },
+                    "uuid": "8dab8b08-e91d-4f74-8cbe-178a236ef9e1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1281 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.1061 mm",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 91.95
+                    },
+                    "uuid": "e04007c3-31af-4f03-8044-60dbf68077fa"
+                },
+                {
+                    "description": "Via [P3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.2,
+                        "y": 92.3
+                    },
+                    "uuid": "e2c24f18-238b-4345-8333-7898ddb49cdb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1139 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.6364 mm",
+                    "pos": {
+                        "x": 69.325,
+                        "y": 77.775
+                    },
+                    "uuid": "3214918f-8d6a-4ab0-9a3b-a192e84b665c"
+                },
+                {
+                    "description": "Via [P2V5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 69.2,
+                        "y": 78.2
+                    },
+                    "uuid": "743aea61-9e51-4f7e-a303-eca9fb661b52"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.6750 mm",
+                    "pos": {
+                        "x": 32.799999,
+                        "y": 102.675
+                    },
+                    "uuid": "18c02648-549d-4eea-9989-25af5af239f2"
+                },
+                {
+                    "description": "Track [CC1] on F.Cu, length 10.0000 mm",
+                    "pos": {
+                        "x": 34.5,
+                        "y": 102.4
+                    },
+                    "uuid": "cf85d6e4-2131-4ffe-bbb2-562192e7275c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'A0 design signal clearance' clearance 0.1300 mm; actual 0.1281 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 4.3500 mm",
+                    "pos": {
+                        "x": 83.65,
+                        "y": 91.95
+                    },
+                    "uuid": "061b790a-fc2c-40f5-96a9-079a4a67ff42"
+                },
+                {
+                    "description": "Via [P3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.2,
+                        "y": 92.3
+                    },
+                    "uuid": "e2c24f18-238b-4345-8333-7898ddb49cdb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1751 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of JUSB on F.Cu",
+                    "pos": {
+                        "x": 39.2,
+                        "y": 103.32
+                    },
+                    "uuid": "fa9cbf5e-2373-44be-993d-dff3a686229e"
+                },
+                {
+                    "description": "NPTH pad of JUSB",
+                    "pos": {
+                        "x": 38.89,
+                        "y": 104.395
+                    },
+                    "uuid": "7a6d949f-cb56-4f21-ac54-15dacc3c5329"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1751 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of JUSB on F.Cu",
+                    "pos": {
+                        "x": 32.799999,
+                        "y": 103.32
+                    },
+                    "uuid": "18d71162-91f3-465c-b201-c83fd4e3c005"
+                },
+                {
+                    "description": "NPTH pad of JUSB",
+                    "pos": {
+                        "x": 33.11,
+                        "y": 104.395
+                    },
+                    "uuid": "6632f425-0629-4af4-9741-b625c04353b7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1000 mm; actual 0.0083 mm)",
+            "items": [
+                {
+                    "description": "Via [P3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.4,
+                        "y": 99.1
+                    },
+                    "uuid": "054bf293-5f26-468b-95ef-732b92d73ed2"
+                },
+                {
+                    "description": "PTH pad 1 [P3V3] of JTAG",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 99.0
+                    },
+                    "uuid": "feec7db7-0745-494e-8db1-ec9b6e0b1ad1"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1000 mm; actual 0.0083 mm)",
+            "items": [
+                {
+                    "description": "Via [P3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.4,
+                        "y": 99.1
+                    },
+                    "uuid": "054bf293-5f26-468b-95ef-732b92d73ed2"
+                },
+                {
+                    "description": "PTH pad 1 [P3V3] of JTAG",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 99.0
+                    },
+                    "uuid": "feec7db7-0745-494e-8db1-ec9b6e0b1ad1"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of H0",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 105.0
+                    },
+                    "uuid": "a0658af1-f6af-4d17-a9ca-ffb34889cd1b"
+                },
+                {
+                    "description": "NPTH pad of H0",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 105.0
+                    },
+                    "uuid": "e2f9de33-1dec-498c-8617-3dc488b5d544"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of H1",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 15.0
+                    },
+                    "uuid": "992ce491-e41c-4519-93c5-cf3d9153c75c"
+                },
+                {
+                    "description": "NPTH pad of H1",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 15.0
+                    },
+                    "uuid": "2cc70bea-61a7-4ac7-b554-e37ed614530d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of H3",
+                    "pos": {
+                        "x": 185.0,
+                        "y": 15.0
+                    },
+                    "uuid": "7f734ac0-d8d3-4aa4-a71f-be4079356f4a"
+                },
+                {
+                    "description": "NPTH pad of H3",
+                    "pos": {
+                        "x": 185.0,
+                        "y": 15.0
+                    },
+                    "uuid": "4685c286-0d8e-4451-9f44-1725fc5d02fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of H2",
+                    "pos": {
+                        "x": 185.0,
+                        "y": 105.0
+                    },
+                    "uuid": "e7b469fa-4104-462b-98c0-53412e5688ae"
+                },
+                {
+                    "description": "NPTH pad of H2",
+                    "pos": {
+                        "x": 185.0,
+                        "y": 105.0
+                    },
+                    "uuid": "9a3327d6-6312-4c8d-a0fc-ad69c197874d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

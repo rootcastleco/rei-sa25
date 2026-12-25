@@ -1,0 +1,289 @@
+Designator,Section,Kind,Value_Notes,MPN,Footprint,Side,X_mm,Y_mm,Rotation_deg
+JA,Scope A,IC,,031-5431,Amphenol-031-5431-revL,Top,-66,36,0
+KAC,Scope A,IC,Deenergized NC; verify polarity against package marking,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,Top,-71.0,22.0,0
+Q1,Scope A,IC,,"2N7002,215",Package_TO_SOT_SMD:SOT-23,Top,-64.0,21.0,0
+R1,Scope A,R,100k,Yageo RC0603FR series; 100k,0603,Top,-65.5,16.0,0
+D1,Scope A,diode,,1N4148WS-7-F,Diode_SMD:D_SOD-323,Top,-64.5,26.0,0
+C1,Scope A,C,100nF/50V,Murata GRM188 series; 100nF/50V,0805,Top,-77.0,29.0,0
+R2,Scope A,R,909k,RT0603BRD07909KL,0603,Top,-77.0,15.0,0
+R3,Scope A,R,101k,RT0603BRD07101KL,0603,Top,-77.0,12.0,0
+C2,Scope A,C,2.2pF C0G,Murata GRM188 series; 2.2pF C0G,0603,Top,-73.0,15.0,0
+C3,Scope A,C,18pF C0G,Murata GRM188 series; 18pF C0G,0603,Top,-73.0,12.0,0
+CTA,Scope A,C,1.0pF C0G (tuning option; prototype population 1pF),GRM1885C1H1R0CA01D,0603,Top,-70.0,12.0,0
+KAR,Scope A,IC,Deenergized NC; verify polarity against package marking,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,Top,-59.0,15.0,0
+Q2,Scope A,IC,,"2N7002,215",Package_TO_SOT_SMD:SOT-23,Top,-52.0,12.0,0
+R4,Scope A,R,100k,Yageo RC0603FR series; 100k,0603,Top,-51.0,9.0,0
+D2,Scope A,diode,,1N4148WS-7-F,Diode_SMD:D_SOD-323,Top,-52.5,19.0,0
+R5,Scope A,R,330R,Yageo RC0603FR series; 330R,0603,Top,-62.0,7.0,0
+D3,Scope A,diode,,BAV21WS-7-F,Diode_SMD:D_SOD-323,Top,-58.5,7.0,0
+D4,Scope A,diode,,BAV21WS-7-F,Diode_SMD:D_SOD-323,Top,-56.0,6.0,0
+UABUF,Scope A,IC,,ADA4817-1ACPZ-R7,Package_CSP:LFCSP-8-1EP_3x3mm_P0.5mm_EP1.45x1.74mm,Top,-66.0,5.0,0
+C4,Scope A,C,100nF,Murata GRM188 series; 100nF,0603,Top,-70.0,4.0,0
+C5,Scope A,C,100nF,Murata GRM188 series; 100nF,0603,Top,-70.0,1.0,0
+UAFDA,Scope A,IC,,THS4541IRGTR,TI-RGT0016,Top,-66.0,-2.0,0
+R6,Scope A,R,402R,Yageo RC0603FR series; 402R,0603,Top,-70.0,-2.0,0
+R7,Scope A,R,402R,Yageo RC0603FR series; 402R,0603,Top,-70.0,-5.0,0
+R8,Scope A,R,402R,Yageo RC0603FR series; 402R,0603,Top,-62.0,-2.0,0
+R9,Scope A,R,402R,Yageo RC0603FR series; 402R,0603,Top,-62.0,-5.0,0
+C6,Scope A,C,100nF,Murata GRM188 series; 100nF,0603,Top,-70.0,-8.0,0
+C7,Scope A,C,100nF,Murata GRM188 series; 100nF,0603,Top,-67.0,-8.0,0
+R10,Scope A,R,49.9R,Yageo RC0603FR series; 49.9R,0603,Top,-61.0,-8.0,0
+R11,Scope A,R,49.9R,Yageo RC0603FR series; 49.9R,0603,Top,-58.0,-8.0,0
+C8,Scope A,C,47pF C0G,Murata GRM188 series; 47pF C0G,0603,Top,-56.0,-10.0,0
+JB,Scope B,IC,,031-5431,Amphenol-031-5431-revL,Top,-36,36,0
+KBC,Scope B,IC,Deenergized NC; verify polarity against package marking,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,Top,-41.0,22.0,0
+Q3,Scope B,IC,,"2N7002,215",Package_TO_SOT_SMD:SOT-23,Top,-34.0,21.0,0
+R12,Scope B,R,100k,Yageo RC0603FR series; 100k,0603,Top,-35.5,16.0,0
+D5,Scope B,diode,,1N4148WS-7-F,Diode_SMD:D_SOD-323,Top,-34.5,26.0,0
+C9,Scope B,C,100nF/50V,Murata GRM188 series; 100nF/50V,0805,Top,-47.0,29.0,0
+R13,Scope B,R,909k,RT0603BRD07909KL,0603,Top,-47.0,15.0,0
+R14,Scope B,R,101k,RT0603BRD07101KL,0603,Top,-47.0,12.0,0
+C10,Scope B,C,2.2pF C0G,Murata GRM188 series; 2.2pF C0G,0603,Top,-43.0,15.0,0
+C11,Scope B,C,18pF C0G,Murata GRM188 series; 18pF C0G,0603,Top,-43.0,12.0,0
+CTB,Scope B,C,1.0pF C0G (tuning option; prototype population 1pF),GRM1885C1H1R0CA01D,0603,Top,-40.0,12.0,0
+KBR,Scope B,IC,Deenergized NC; verify polarity against package marking,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,Top,-29.0,15.0,0
+Q4,Scope B,IC,,"2N7002,215",Package_TO_SOT_SMD:SOT-23,Top,-22.0,12.0,0
+R15,Scope B,R,100k,Yageo RC0603FR series; 100k,0603,Top,-21.0,9.0,0
+D6,Scope B,diode,,1N4148WS-7-F,Diode_SMD:D_SOD-323,Top,-22.5,19.0,0
+R16,Scope B,R,330R,Yageo RC0603FR series; 330R,0603,Top,-32.0,7.0,0
+D7,Scope B,diode,,BAV21WS-7-F,Diode_SMD:D_SOD-323,Top,-28.5,7.0,0
+D8,Scope B,diode,,BAV21WS-7-F,Diode_SMD:D_SOD-323,Top,-26.0,6.0,0
+UBBUF,Scope B,IC,,ADA4817-1ACPZ-R7,Package_CSP:LFCSP-8-1EP_3x3mm_P0.5mm_EP1.45x1.74mm,Top,-36.0,5.0,0
+C12,Scope B,C,100nF,Murata GRM188 series; 100nF,0603,Top,-40.0,4.0,0
+C13,Scope B,C,100nF,Murata GRM188 series; 100nF,0603,Top,-40.0,1.0,0
+UBFDA,Scope B,IC,,THS4541IRGTR,TI-RGT0016,Top,-36.0,-2.0,0
+R17,Scope B,R,402R,Yageo RC0603FR series; 402R,0603,Top,-40.0,-2.0,0
+R18,Scope B,R,402R,Yageo RC0603FR series; 402R,0603,Top,-40.0,-5.0,0
+R19,Scope B,R,402R,Yageo RC0603FR series; 402R,0603,Top,-32.0,-2.0,0
+R20,Scope B,R,402R,Yageo RC0603FR series; 402R,0603,Top,-32.0,-5.0,0
+C14,Scope B,C,100nF,Murata GRM188 series; 100nF,0603,Top,-40.0,-8.0,0
+C15,Scope B,C,100nF,Murata GRM188 series; 100nF,0603,Top,-37.0,-8.0,0
+R21,Scope B,R,49.9R,Yageo RC0603FR series; 49.9R,0603,Top,-31.0,-8.0,0
+R22,Scope B,R,49.9R,Yageo RC0603FR series; 49.9R,0603,Top,-28.0,-8.0,0
+C16,Scope B,C,47pF C0G,Murata GRM188 series; 47pF C0G,0603,Top,-26.0,-10.0,0
+UADC,ADC,IC,Parallel CMOS two’s complement; 100 MHz simultaneous; strap RESET high SEN low SCLK low,ADS4225IRGCR,TI-RGC0064H,Top,-51,-19,0
+R23,ADC,R,22R,RC0402FR-0722RL,0402,Top,-45.1,-18.25,0
+R24,ADC,R,22R,RC0402FR-0722RL,0402,Top,-42.9,-17.75,0
+R25,ADC,R,22R,RC0402FR-0722RL,0402,Top,-45.1,-17.25,0
+R26,ADC,R,22R,RC0402FR-0722RL,0402,Top,-42.9,-16.75,0
+R27,ADC,R,22R,RC0402FR-0722RL,0402,Top,-45.1,-16.25,0
+R28,ADC,R,22R,RC0402FR-0722RL,0402,Top,-45.1,-15.25,0
+R29,ADC,R,22R,RC0402FR-0722RL,0402,Top,-47.25,-13.1,90
+R30,ADC,R,22R,RC0402FR-0722RL,0402,Top,-48.25,-13.1,90
+R31,ADC,R,22R,RC0402FR-0722RL,0402,Top,-48.75,-10.9,90
+R32,ADC,R,22R,RC0402FR-0722RL,0402,Top,-49.25,-13.1,90
+R33,ADC,R,22R,RC0402FR-0722RL,0402,Top,-49.75,-10.9,90
+R34,ADC,R,22R,RC0402FR-0722RL,0402,Top,-50.25,-13.1,90
+R35,ADC,R,22R,RC0402FR-0722RL,0402,Top,-53.75,-13.1,90
+R36,ADC,R,22R,RC0402FR-0722RL,0402,Top,-54.75,-13.1,90
+R37,ADC,R,22R,RC0402FR-0722RL,0402,Top,-56.9,-15.25,180
+R38,ADC,R,22R,RC0402FR-0722RL,0402,Top,-56.9,-16.25,180
+R39,ADC,R,22R,RC0402FR-0722RL,0402,Top,-59.1,-16.75,180
+R40,ADC,R,22R,RC0402FR-0722RL,0402,Top,-56.9,-17.25,180
+R41,ADC,R,22R,RC0402FR-0722RL,0402,Top,-59.1,-17.75,180
+R42,ADC,R,22R,RC0402FR-0722RL,0402,Top,-56.9,-18.25,180
+R43,ADC,R,22R,RC0402FR-0722RL,0402,Top,-59.1,-20.25,180
+R44,ADC,R,22R,RC0402FR-0722RL,0402,Top,-56.9,-19.25,180
+R45,ADC,R,22R,RC0402FR-0722RL,0402,Top,-56.9,-20.25,180
+R46,ADC,R,22R,RC0402FR-0722RL,0402,Top,-56.9,-21.25,180
+R47,ADC,R,22R,RC0402FR-0722RL,0402,Top,-51.25,-13.1,90
+C17,ADC,C,100nF,GRM188R71H104KA93D,0603,Top,-59.0,-25.0,0
+C18,ADC,C,100nF,GRM188R71H104KA93D,0603,Top,-57.1,-26.5,0
+C19,ADC,C,100nF,GRM188R71H104KA93D,0603,Top,-55.2,-25.0,0
+C20,ADC,C,100nF,GRM188R71H104KA93D,0603,Top,-53.3,-26.5,0
+C21,ADC,C,100nF,GRM188R71H104KA93D,0603,Top,-45.0,-25.0,0
+C22,ADC,C,100nF,GRM188R71H104KA93D,0603,Top,-43.1,-26.5,0
+C23,ADC,C,100nF,Murata GRM188 series; 100nF,0603,Top,-51.6,-28.1,0
+XADC,ADC,IC,,AK3BDAF1-100.0000T,AK3B-3225,Top,-64.0,-18.0,0
+C24,ADC,C,100nF,Murata GRM188 series; 100nF,0603,Top,-67.5,-18.0,0
+C25,ADC,C,100nF,Murata GRM188 series; 100nF,0603,Top,-61.0,-15.5,0
+C26,ADC,C,100nF,Murata GRM188 series; 100nF,0603,Top,-60.5,-19.0,0
+R48,ADC,R,100R,Yageo RC0603FR series; 100R,0603,Top,-50.5,-25.1,0
+UFPGA,Capture,IC,Official FPGA-SC-02033 v2.0 TQFP144 pinout; 1008 kbit EBR,LFE5U-25F-7TG144C,Package_QFP:TQFP-144_20x20mm_P0.5mm,Top,-28,-30,0
+R49,Capture,R,10k,Yageo RC0603FR series; 10k,0603,Top,-9.0,-34.0,0
+R50,Capture,R,10k,Yageo RC0603FR series; 10k,0603,Top,-5.8,-34.0,0
+R51,Capture,R,10k,Yageo RC0603FR series; 10k,0603,Top,-4.6,-35.5,0
+R52,Capture,R,10k,Yageo RC0603FR series; 10k,0603,Top,-9.0,-36.5,0
+R53,Capture,R,10k,Yageo RC0603FR series; 10k,0603,Top,-5.8,-37.0,0
+R54,Capture,R,10k,Yageo RC0603FR series; 10k,0603,Top,-2.5999999999999996,-37.0,0
+R55,Capture,R,10k,Yageo RC0603FR series; 10k,0603,Top,-9.0,-39.0,0
+R56,Capture,R,10k,Yageo RC0603FR series; 10k,0603,Top,-8.8,-40.5,0
+R57,Capture,R,10k,Yageo RC0603FR series; 10k,0603,Top,-1.5999999999999996,-35.5,0
+C27,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-15.5,-14.0,0
+C28,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-15.5,-16.0,0
+C29,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-15.5,-17.5,0
+C30,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-14.5,-20.0,0
+C31,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-14.5,-22.0,0
+C32,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-14.5,-24.0,0
+C33,Capture,C,4.7uF,Murata GRM188 series; 4.7uF,0805,Top,-5.0,-25.0,0
+C34,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-12.5,-11.5,0
+C35,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-12.5,-18.5,0
+C36,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-11.5,-20.0,0
+C37,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-11.5,-21.5,0
+C38,Capture,C,4.7uF,Murata GRM188 series; 4.7uF,0805,Top,-1.0,-25.0,0
+C39,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-9.5,-11.5,0
+C40,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-9.5,-18.5,0
+C41,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-8.5,-20.0,0
+C42,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-8.5,-21.5,0
+C43,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-10.0,-23.0,0
+C44,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-10.0,-24.5,0
+C45,Capture,C,4.7uF,Murata GRM188 series; 4.7uF,0805,Top,1.0,-27.0,0
+C46,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-6.5,-11.5,0
+C47,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-6.5,-18.5,0
+C48,Capture,C,4.7uF,Murata GRM188 series; 4.7uF,0805,Top,4.0,-25.0,0
+UFLASH,Capture,IC,,W25Q32JVSSIQ,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,Top,-9.0,-15.0,0
+C49,Capture,C,100nF,Murata GRM188 series; 100nF,0603,Top,-2.5,-15.0,0
+JTAG,Capture,IC,,Samtec TSW-105-07-G-D,Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical,Top,-6.0,-39.0,0
+JLOGIC,Logic,IC,,61201621721,Connector_IDC:IDC-Header_2x08_P2.54mm_Horizontal,Top,-13,38,90
+R58,Logic,R,100R,Yageo RC0603FR series; 100R,0603,Top,-14.0,26.0,90
+R59,Logic,R,100k,Yageo RC0603FR series; 100k,0603,Top,-14.0,21.0,90
+D9,Logic,diode,,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,Top,-14.0,23.5,90
+R60,Logic,R,100R,Yageo RC0603FR series; 100R,0603,Top,-11.5,26.0,90
+R61,Logic,R,100k,Yageo RC0603FR series; 100k,0603,Top,-11.5,21.0,90
+D10,Logic,diode,,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,Top,-11.5,23.5,90
+R62,Logic,R,100R,Yageo RC0603FR series; 100R,0603,Top,-9.0,26.0,90
+R63,Logic,R,100k,Yageo RC0603FR series; 100k,0603,Top,-9.0,21.0,90
+D11,Logic,diode,,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,Top,-9.0,23.5,90
+R64,Logic,R,100R,Yageo RC0603FR series; 100R,0603,Top,-6.5,26.0,90
+R65,Logic,R,100k,Yageo RC0603FR series; 100k,0603,Top,-6.5,21.0,90
+D12,Logic,diode,,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,Top,-6.5,23.5,90
+R66,Logic,R,100R,Yageo RC0603FR series; 100R,0603,Top,-4.0,26.0,90
+R67,Logic,R,100k,Yageo RC0603FR series; 100k,0603,Top,-4.0,21.0,90
+D13,Logic,diode,,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,Top,-4.0,23.5,90
+R68,Logic,R,100R,Yageo RC0603FR series; 100R,0603,Top,-1.5,26.0,90
+R69,Logic,R,100k,Yageo RC0603FR series; 100k,0603,Top,-1.5,21.0,90
+D14,Logic,diode,,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,Top,-1.5,23.5,90
+R70,Logic,R,100R,Yageo RC0603FR series; 100R,0603,Top,1.0,26.0,90
+R71,Logic,R,100k,Yageo RC0603FR series; 100k,0603,Top,1.0,21.0,90
+D15,Logic,diode,,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,Top,1.0,23.5,90
+R72,Logic,R,100R,Yageo RC0603FR series; 100R,0603,Top,3.5,26.0,90
+R73,Logic,R,100k,Yageo RC0603FR series; 100k,0603,Top,3.5,21.0,90
+D16,Logic,diode,,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,Top,3.5,23.5,90
+ULOG,Logic,IC,,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,Top,-5.0,16.0,0
+C50,Logic,C,100nF,Murata GRM188 series; 100nF,0603,Top,1.0,15.0,0
+JUSB,USB,IC,,USB4105-GF-A-060,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,Top,-64,-47,0
+UUSB,USB,IC,,FT232HL-REEL,Package_QFP:LQFP-48_7x7mm_P0.5mm,Top,-64,-36,0
+R74,USB,R,0R,Yageo RC0603FR series; 0R,0603,Top,-68.0,-30.0,0
+R75,USB,R,12k 1%,Yageo RC0603FR series; 12k 1%,0603,Top,-71.0,-39.0,0
+C51,USB,C,100nF,Murata GRM188 series; 100nF,0603,Top,-70.0,-28.5,0
+C52,USB,C,100nF,Murata GRM188 series; 100nF,0603,Top,-67.0,-28.5,0
+C53,USB,C,100nF,Murata GRM188 series; 100nF,0603,Top,-65.0,-30.0,0
+C54,USB,C,100nF,Murata GRM188 series; 100nF,0603,Top,-62.5,-28.5,0
+C55,USB,C,100nF,Murata GRM188 series; 100nF,0603,Top,-61.5,-30.0,0
+C56,USB,C,4.7uF,Murata GRM188 series; 4.7uF,0805,Top,-58.0,-29.5,0
+R76,USB,R,10k,Yageo RC0603FR series; 10k,0603,Top,-71.0,-41.5,0
+XUSB,USB,IC,,ABM8-12.000MHZ-B2-T,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,Top,-74.0,-35.0,0
+C57,USB,C,18pF,Murata GRM188 series; 18pF,0603,Top,-77.5,-33.0,0
+C58,USB,C,18pF,Murata GRM188 series; 18pF,0603,Top,-77.5,-37.0,0
+UEE,USB,IC,,93LC66BT-I/SN,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Top,-53.0,-38.0,0
+R77,USB,R,0R,Yageo RC0603FR series; 0R,0603,Top,-55.0,-42.0,0
+R78,USB,R,2.2k,Yageo RC0603FR series; 2.2k,0603,Top,-51.0,-42.0,0
+C59,USB,C,100nF,Murata GRM188 series; 100nF,0603,Top,-47.5,-38.0,0
+D17,USB,diode,,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,Top,-72.0,-44.0,0
+D18,USB,diode,,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,Top,-70.5,-45.5,0
+UAON,Power,IC,,TLV75533PDBVR,Package_TO_SOT_SMD:SOT-23-5,Top,-77.0,-23.0,0
+C60,Power,C,1uF,Murata GRM188 series; 1uF,0603,Top,-80.5,-23.0,0
+C61,Power,C,1uF,Murata GRM188 series; 1uF,0603,Top,-73.5,-22.0,0
+UCC,Power,IC,,TUSB320IRWBR,Package_DFN_QFN:Texas_X2QFN-12_1.6x1.6mm_P0.4mm,Top,-77.0,-43.0,0
+R79,Power,R,900k,Yageo RC0603FR series; 900k,0603,Top,-83.0,-41.0,0
+R80,Power,R,4.7k,Yageo RC0603FR series; 4.7k,0603,Top,-83.0,-38.0,0
+R81,Power,R,4.7k,Yageo RC0603FR series; 4.7k,0603,Top,-79.6,-38.5,0
+R82,Power,R,4.7k,Yageo RC0603FR series; 4.7k,0603,Top,-78.2,-40.0,0
+C62,Power,C,100nF,Murata GRM188 series; 100nF,0603,Top,-80.5,-45.0,0
+UPOWER,Power,IC,"Microchip DS40002028A 14-pin SOIC, default PB1 SDA/PB0 SCL; fail closed reset",ATTINY1604-SSNR,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,Top,-77.0,-13.0,0
+R83,Power,R,100k,Yageo RC0603FR series; 100k,0603,Top,-71.0,-12.0,0
+C63,Power,C,100nF,Murata GRM188 series; 100nF,0603,Top,-83.0,-13.0,0
+JUPDI,Power,IC,,Samtec TSW-103-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Top,-84.0,-20.0,0
+USW,Power,IC,,TPS22917DBVR,Package_TO_SOT_SMD:SOT-23-6,Top,-67.0,-25.0,0
+C64,Power,C,10nF,Murata GRM188 series; 10nF,0603,Top,-65.0,-22.5,0
+C65,Power,C,10uF,Murata GRM188 series; 10uF,0805,Top,-71.0,-24.0,0
+UP3V3,Power,IC,,TPS62130RGTR,Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,Top,15.0,-31.0,0
+L1,Power,L,2.2uH,Coilcraft XAL4020-222MEC,Inductor_SMD:L_Coilcraft_XAL4020-XXX,Top,21.0,-31.0,0
+C66,Power,C,10uF,Murata GRM188 series; 10uF,0805,Top,10.0,-31.0,0
+C67,Power,C,22uF,Murata GRM188 series; 22uF,1206,Top,26.0,-31.0,0
+R84,Power,R,312k,Yageo RC0603FR series; 312k,0603,Top,18.0,-35.0,0
+R85,Power,R,100k,Yageo RC0603FR series; 100k,0603,Top,21.0,-35.0,0
+C68,Power,C,3.3nF,Murata GRM188 series; 3.3nF,0603,Top,12.0,-35.0,0
+UP2V5,Power,IC,,TPS62130RGTR,Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,Top,40.0,-31.0,0
+L2,Power,L,2.2uH,Coilcraft XAL4020-222MEC,Inductor_SMD:L_Coilcraft_XAL4020-XXX,Top,46.0,-31.0,0
+C69,Power,C,10uF,Murata GRM188 series; 10uF,0805,Top,35.0,-31.0,0
+C70,Power,C,22uF,Murata GRM188 series; 22uF,1206,Top,51.0,-31.0,0
+R86,Power,R,212k,Yageo RC0603FR series; 212k,0603,Top,43.0,-35.0,0
+R87,Power,R,100k,Yageo RC0603FR series; 100k,0603,Top,46.0,-35.0,0
+C71,Power,C,3.3nF,Murata GRM188 series; 3.3nF,0603,Top,37.0,-35.0,0
+UD1V8,Power,IC,,TPS62130RGTR,Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,Top,15.0,-43.0,0
+L3,Power,L,2.2uH,Coilcraft XAL4020-222MEC,Inductor_SMD:L_Coilcraft_XAL4020-XXX,Top,21.0,-43.0,0
+C72,Power,C,10uF,Murata GRM188 series; 10uF,0805,Top,10.0,-43.0,0
+C73,Power,C,22uF,Murata GRM188 series; 22uF,1206,Top,26.0,-43.0,0
+R88,Power,R,125k,Yageo RC0603FR series; 125k,0603,Top,18.0,-47.0,0
+R89,Power,R,100k,Yageo RC0603FR series; 100k,0603,Top,21.0,-47.0,0
+C74,Power,C,3.3nF,Murata GRM188 series; 3.3nF,0603,Top,12.0,-47.0,0
+UCORE1V1,Power,IC,,TPS62130RGTR,Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,Top,40.0,-43.0,0
+L4,Power,L,2.2uH,Coilcraft XAL4020-222MEC,Inductor_SMD:L_Coilcraft_XAL4020-XXX,Top,46.0,-43.0,0
+C75,Power,C,10uF,Murata GRM188 series; 10uF,0805,Top,35.0,-43.0,0
+C76,Power,C,22uF,Murata GRM188 series; 22uF,1206,Top,51.0,-43.0,0
+R90,Power,R,37.4k,Yageo RC0603FR series; 37.4k,0603,Top,43.0,-47.0,0
+R91,Power,R,100k,Yageo RC0603FR series; 100k,0603,Top,46.0,-47.0,0
+C77,Power,C,3.3nF,Murata GRM188 series; 3.3nF,0603,Top,37.0,-47.0,0
+UADCLDO,Power,IC,,TPS7A2018PDBVR,Package_TO_SOT_SMD:SOT-23-5,Top,-15.0,-4.0,0
+C78,Power,C,1uF,Murata GRM188 series; 1uF,0603,Top,-18.5,-4.0,0
+C79,Power,C,1uF,Murata GRM188 series; 1uF,0603,Top,-11.5,-4.0,0
+UNEG4,Power,IC,,LM27761DSGR,Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm,Top,18.0,-13.0,0
+C80,Power,C,4.7uF,Murata GRM188 series; 4.7uF,0805,Top,14.0,-13.0,0
+C81,Power,C,4.7uF,Murata GRM188 series; 4.7uF,0805,Top,22.0,-13.0,0
+C82,Power,C,1uF,Murata GRM188 series; 1uF,0603,Top,18.0,-9.0,0
+C83,Power,C,4.7uF,Murata GRM188 series; 4.7uF,0805,Top,22.0,-9.0,0
+R92,Power,R,226k,Yageo RC0603FR series; 226k,0603,Top,14.0,-17.0,0
+R93,Power,R,100k,Yageo RC0603FR series; 100k,0603,Top,18.0,-17.0,0
+UNEG25,Power,IC,,LM27761DSGR,Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm,Top,40.0,-13.0,0
+C84,Power,C,4.7uF,Murata GRM188 series; 4.7uF,0805,Top,36.0,-13.0,0
+C85,Power,C,4.7uF,Murata GRM188 series; 4.7uF,0805,Top,44.0,-13.0,0
+C86,Power,C,1uF,Murata GRM188 series; 1uF,0603,Top,40.0,-9.0,0
+C87,Power,C,4.7uF,Murata GRM188 series; 4.7uF,0805,Top,44.0,-9.0,0
+R94,Power,R,105k,Yageo RC0603FR series; 105k,0603,Top,36.0,-17.0,0
+R95,Power,R,100k,Yageo RC0603FR series; 100k,0603,Top,40.0,-17.0,0
+JCOM,DMM,IC,,FCR7350B,Connector:Banana_Cliff_FCR7350B_S16N-PC_Horizontal,Top,35,24,-90
+JV,DMM,IC,,FCR7350R,Connector:Banana_Cliff_FCR7350R_S16N-PC_Horizontal,Top,56,24,-90
+JMA,DMM,IC,,FCR7350Y,Connector:Banana_Cliff_FCR7350Y_S16N-PC_Horizontal,Top,77,24,-90
+KDMMV,DMM,IC,Deenergized NC; verify polarity against package marking,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,Top,54.0,13.0,0
+Q5,DMM,IC,,"2N7002,215",Package_TO_SOT_SMD:SOT-23,Top,61.0,10.0,0
+R96,DMM,R,100k,Yageo RC0603FR series; 100k,0603,Top,62.0,7.0,0
+D19,DMM,diode,,1N4148WS-7-F,Diode_SMD:D_SOD-323,Top,60.5,17.0,0
+R97,DMM,R,909k,Yageo RC0603FR series; 909k,1206,Top,52.0,4.0,0
+R98,DMM,R,100k,Yageo RC0603FR series; 100k,0603,Top,52.0,0.0,0
+R99,DMM,R,1k,Yageo RC0603FR series; 1k,0603,Top,55.0,-1.0,0
+C88,DMM,C,10nF,Murata GRM188 series; 10nF,0603,Top,58.0,-1.0,0
+D20,DMM,diode,,BAV21WS-7-F,Diode_SMD:D_SOD-323,Top,55.0,2.0,0
+D21,DMM,diode,,BAV21WS-7-F,Diode_SMD:D_SOD-323,Top,58.5,2.0,0
+KDMMR,DMM,IC,Deenergized NC; verify polarity against package marking,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,Top,72.0,6.0,0
+Q6,DMM,IC,,"2N7002,215",Package_TO_SOT_SMD:SOT-23,Top,79.0,3.0,0
+R100,DMM,R,100k,Yageo RC0603FR series; 100k,0603,Top,82.5,2.5,0
+D22,DMM,diode,,1N4148WS-7-F,Diode_SMD:D_SOD-323,Top,78.5,10.0,0
+R101,DMM,R,1k 0.1%,Yageo RC0603FR series; 1k 0.1%,0603,Top,67.0,-2.0,0
+R102,DMM,R,100k 0.1%,Yageo RC0603FR series; 100k 0.1%,0603,Top,70.0,-2.0,0
+R103,DMM,R,10k,Yageo RC0603FR series; 10k,0603,Top,65.0,0.0,0
+C89,DMM,C,10nF,Murata GRM188 series; 10nF,0603,Top,62.0,0.0,0
+D23,DMM,diode,,BAV21WS-7-F,Diode_SMD:D_SOD-323,Top,65.0,-3.5,0
+D24,DMM,diode,,BAV21WS-7-F,Diode_SMD:D_SOD-323,Top,61.5,-3.0,0
+F1,DMM,F,"125mA candidate fuse, 100mA limit; verify actual fuse and footprint",0466.125NRHF (verify interrupt rating),1206,Top,77.0,14.0,0
+RSHUNT,DMM,R,10R 0.1% 0.5W,Vishay PCNM2512E10R0BST5,2512,Top,78.0,-0.5,0
+R104,DMM,R,1k,Yageo RC0603FR series; 1k,0603,Top,75.0,-4.0,0
+C90,DMM,C,10nF,Murata GRM188 series; 10nF,0603,Top,78.0,-4.0,0
+D25,DMM,diode,,BAV21WS-7-F,Diode_SMD:D_SOD-323,Top,75.0,-7.0,0
+D26,DMM,diode,,BAV21WS-7-F,Diode_SMD:D_SOD-323,Top,78.5,-7.0,0
+UREF,DMM,IC,,REF3020AIDBZR,Package_TO_SOT_SMD:SOT-23,Top,61.0,-11.0,0
+C91,DMM,C,100nF,Murata GRM188 series; 100nF,0603,Top,57.5,-11.0,0
+C92,DMM,C,1uF,Murata GRM188 series; 1uF,0603,Top,64.5,-11.0,0
+UDMM,DMM,IC,,ADS1220IPWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,Top,70.0,-15.0,0
+C93,DMM,C,100nF,Murata GRM188 series; 100nF,0603,Top,64.5,-15.0,0
+C94,DMM,C,100nF,Murata GRM188 series; 100nF,0603,Top,75.5,-15.0,0
+JCOMP,Logic,IC,,Samtec TSW-102-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Top,-21,46,90
+R105,Logic,R,1k,Yageo RC0603FR series; 1k,0603,Top,-21.0,42.0,0
+R106,Logic,R,330R,Yageo RC0603FR series; 330R,0603,Top,15.0,33.0,90
+LED1,Logic,LED,,LTST-C190KGKT,LED_SMD:LED_0603_1608Metric,Top,15.0,38.0,0
+R107,Logic,R,330R,Yageo RC0603FR series; 330R,0603,Top,19.2,33.0,90
+LED2,Logic,LED,,LTST-C190KGKT,LED_SMD:LED_0603_1608Metric,Top,19.2,38.0,0
+R108,Logic,R,330R,Yageo RC0603FR series; 330R,0603,Top,23.4,33.0,90
+LED3,Logic,LED,,LTST-C190KGKT,LED_SMD:LED_0603_1608Metric,Top,23.4,38.0,0
+R109,Logic,R,330R,Yageo RC0603FR series; 330R,0603,Top,27.1,33.0,90
+LED4,Logic,LED,,LTST-C190KGKT,LED_SMD:LED_0603_1608Metric,Top,26.6,38.0,0

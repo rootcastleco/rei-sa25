@@ -1,0 +1,289 @@
+Reference,MPN,Footprint,X_mm_centered,Y_mm_up_centered,Rotation_CCW_deg,Side,Section,Model_accuracy
+JA,031-5431,Amphenol-031-5431-revL,-66,36,0,Top,Scope A,Parametric package envelope
+KAC,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,-71.0,22.0,0,Top,Scope A,Parametric package envelope
+Q1,"2N7002,215",Package_TO_SOT_SMD:SOT-23,-64.0,21.0,0,Top,Scope A,Parametric package envelope
+R1,Yageo RC0603FR series; 100k,0603,-65.5,16.0,0,Top,Scope A,Parametric package envelope
+D1,1N4148WS-7-F,Diode_SMD:D_SOD-323,-64.5,26.0,0,Top,Scope A,Parametric package envelope
+C1,Murata GRM188 series; 100nF/50V,0805,-77.0,29.0,0,Top,Scope A,Parametric package envelope
+R2,RT0603BRD07909KL,0603,-77.0,15.0,0,Top,Scope A,Parametric package envelope
+R3,RT0603BRD07101KL,0603,-77.0,12.0,0,Top,Scope A,Parametric package envelope
+C2,Murata GRM188 series; 2.2pF C0G,0603,-73.0,15.0,0,Top,Scope A,Parametric package envelope
+C3,Murata GRM188 series; 18pF C0G,0603,-73.0,12.0,0,Top,Scope A,Parametric package envelope
+CTA,GRM1885C1H1R0CA01D,0603,-70.0,12.0,0,Top,Scope A,Parametric package envelope
+KAR,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,-59.0,15.0,0,Top,Scope A,Parametric package envelope
+Q2,"2N7002,215",Package_TO_SOT_SMD:SOT-23,-52.0,12.0,0,Top,Scope A,Parametric package envelope
+R4,Yageo RC0603FR series; 100k,0603,-51.0,9.0,0,Top,Scope A,Parametric package envelope
+D2,1N4148WS-7-F,Diode_SMD:D_SOD-323,-52.5,19.0,0,Top,Scope A,Parametric package envelope
+R5,Yageo RC0603FR series; 330R,0603,-62.0,7.0,0,Top,Scope A,Parametric package envelope
+D3,BAV21WS-7-F,Diode_SMD:D_SOD-323,-58.5,7.0,0,Top,Scope A,Parametric package envelope
+D4,BAV21WS-7-F,Diode_SMD:D_SOD-323,-56.0,6.0,0,Top,Scope A,Parametric package envelope
+UABUF,ADA4817-1ACPZ-R7,Package_CSP:LFCSP-8-1EP_3x3mm_P0.5mm_EP1.45x1.74mm,-66.0,5.0,0,Top,Scope A,Parametric package envelope
+C4,Murata GRM188 series; 100nF,0603,-70.0,4.0,0,Top,Scope A,Parametric package envelope
+C5,Murata GRM188 series; 100nF,0603,-70.0,1.0,0,Top,Scope A,Parametric package envelope
+UAFDA,THS4541IRGTR,TI-RGT0016,-66.0,-2.0,0,Top,Scope A,Parametric package envelope
+R6,Yageo RC0603FR series; 402R,0603,-70.0,-2.0,0,Top,Scope A,Parametric package envelope
+R7,Yageo RC0603FR series; 402R,0603,-70.0,-5.0,0,Top,Scope A,Parametric package envelope
+R8,Yageo RC0603FR series; 402R,0603,-62.0,-2.0,0,Top,Scope A,Parametric package envelope
+R9,Yageo RC0603FR series; 402R,0603,-62.0,-5.0,0,Top,Scope A,Parametric package envelope
+C6,Murata GRM188 series; 100nF,0603,-70.0,-8.0,0,Top,Scope A,Parametric package envelope
+C7,Murata GRM188 series; 100nF,0603,-67.0,-8.0,0,Top,Scope A,Parametric package envelope
+R10,Yageo RC0603FR series; 49.9R,0603,-61.0,-8.0,0,Top,Scope A,Parametric package envelope
+R11,Yageo RC0603FR series; 49.9R,0603,-58.0,-8.0,0,Top,Scope A,Parametric package envelope
+C8,Murata GRM188 series; 47pF C0G,0603,-56.0,-10.0,0,Top,Scope A,Parametric package envelope
+JB,031-5431,Amphenol-031-5431-revL,-36,36,0,Top,Scope B,Parametric package envelope
+KBC,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,-41.0,22.0,0,Top,Scope B,Parametric package envelope
+Q3,"2N7002,215",Package_TO_SOT_SMD:SOT-23,-34.0,21.0,0,Top,Scope B,Parametric package envelope
+R12,Yageo RC0603FR series; 100k,0603,-35.5,16.0,0,Top,Scope B,Parametric package envelope
+D5,1N4148WS-7-F,Diode_SMD:D_SOD-323,-34.5,26.0,0,Top,Scope B,Parametric package envelope
+C9,Murata GRM188 series; 100nF/50V,0805,-47.0,29.0,0,Top,Scope B,Parametric package envelope
+R13,RT0603BRD07909KL,0603,-47.0,15.0,0,Top,Scope B,Parametric package envelope
+R14,RT0603BRD07101KL,0603,-47.0,12.0,0,Top,Scope B,Parametric package envelope
+C10,Murata GRM188 series; 2.2pF C0G,0603,-43.0,15.0,0,Top,Scope B,Parametric package envelope
+C11,Murata GRM188 series; 18pF C0G,0603,-43.0,12.0,0,Top,Scope B,Parametric package envelope
+CTB,GRM1885C1H1R0CA01D,0603,-40.0,12.0,0,Top,Scope B,Parametric package envelope
+KBR,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,-29.0,15.0,0,Top,Scope B,Parametric package envelope
+Q4,"2N7002,215",Package_TO_SOT_SMD:SOT-23,-22.0,12.0,0,Top,Scope B,Parametric package envelope
+R15,Yageo RC0603FR series; 100k,0603,-21.0,9.0,0,Top,Scope B,Parametric package envelope
+D6,1N4148WS-7-F,Diode_SMD:D_SOD-323,-22.5,19.0,0,Top,Scope B,Parametric package envelope
+R16,Yageo RC0603FR series; 330R,0603,-32.0,7.0,0,Top,Scope B,Parametric package envelope
+D7,BAV21WS-7-F,Diode_SMD:D_SOD-323,-28.5,7.0,0,Top,Scope B,Parametric package envelope
+D8,BAV21WS-7-F,Diode_SMD:D_SOD-323,-26.0,6.0,0,Top,Scope B,Parametric package envelope
+UBBUF,ADA4817-1ACPZ-R7,Package_CSP:LFCSP-8-1EP_3x3mm_P0.5mm_EP1.45x1.74mm,-36.0,5.0,0,Top,Scope B,Parametric package envelope
+C12,Murata GRM188 series; 100nF,0603,-40.0,4.0,0,Top,Scope B,Parametric package envelope
+C13,Murata GRM188 series; 100nF,0603,-40.0,1.0,0,Top,Scope B,Parametric package envelope
+UBFDA,THS4541IRGTR,TI-RGT0016,-36.0,-2.0,0,Top,Scope B,Parametric package envelope
+R17,Yageo RC0603FR series; 402R,0603,-40.0,-2.0,0,Top,Scope B,Parametric package envelope
+R18,Yageo RC0603FR series; 402R,0603,-40.0,-5.0,0,Top,Scope B,Parametric package envelope
+R19,Yageo RC0603FR series; 402R,0603,-32.0,-2.0,0,Top,Scope B,Parametric package envelope
+R20,Yageo RC0603FR series; 402R,0603,-32.0,-5.0,0,Top,Scope B,Parametric package envelope
+C14,Murata GRM188 series; 100nF,0603,-40.0,-8.0,0,Top,Scope B,Parametric package envelope
+C15,Murata GRM188 series; 100nF,0603,-37.0,-8.0,0,Top,Scope B,Parametric package envelope
+R21,Yageo RC0603FR series; 49.9R,0603,-31.0,-8.0,0,Top,Scope B,Parametric package envelope
+R22,Yageo RC0603FR series; 49.9R,0603,-28.0,-8.0,0,Top,Scope B,Parametric package envelope
+C16,Murata GRM188 series; 47pF C0G,0603,-26.0,-10.0,0,Top,Scope B,Parametric package envelope
+UADC,ADS4225IRGCR,TI-RGC0064H,-51,-19,0,Top,ADC,Parametric package envelope
+R23,RC0402FR-0722RL,0402,-58.0,-28.0,0,Top,ADC,Parametric package envelope
+R24,RC0402FR-0722RL,0402,-55.0,-29.0,0,Top,ADC,Parametric package envelope
+R25,RC0402FR-0722RL,0402,-54.0,-30.5,0,Top,ADC,Parametric package envelope
+R26,RC0402FR-0722RL,0402,-52.0,-29.0,0,Top,ADC,Parametric package envelope
+R27,RC0402FR-0722RL,0402,-49.5,-29.0,0,Top,ADC,Parametric package envelope
+R28,RC0402FR-0722RL,0402,-47.0,-29.0,0,Top,ADC,Parametric package envelope
+R29,RC0402FR-0722RL,0402,-57.5,-31.0,0,Top,ADC,Parametric package envelope
+R30,RC0402FR-0722RL,0402,-55.0,-32.0,0,Top,ADC,Parametric package envelope
+R31,RC0402FR-0722RL,0402,-52.5,-32.0,0,Top,ADC,Parametric package envelope
+R32,RC0402FR-0722RL,0402,-51.5,-30.5,0,Top,ADC,Parametric package envelope
+R33,RC0402FR-0722RL,0402,-50.0,-32.0,0,Top,ADC,Parametric package envelope
+R34,RC0402FR-0722RL,0402,-48.0,-30.5,0,Top,ADC,Parametric package envelope
+R35,RC0402FR-0722RL,0402,-57.5,-33.0,0,Top,ADC,Parametric package envelope
+R36,RC0402FR-0722RL,0402,-55.0,-33.5,0,Top,ADC,Parametric package envelope
+R37,RC0402FR-0722RL,0402,-52.5,-33.5,0,Top,ADC,Parametric package envelope
+R38,RC0402FR-0722RL,0402,-52.0,-35.0,0,Top,ADC,Parametric package envelope
+R39,RC0402FR-0722RL,0402,-50.0,-33.5,0,Top,ADC,Parametric package envelope
+R40,RC0402FR-0722RL,0402,-47.5,-33.0,0,Top,ADC,Parametric package envelope
+R41,RC0402FR-0722RL,0402,-57.5,-35.0,0,Top,ADC,Parametric package envelope
+R42,RC0402FR-0722RL,0402,-55.0,-35.0,0,Top,ADC,Parametric package envelope
+R43,RC0402FR-0722RL,0402,-49.5,-35.0,0,Top,ADC,Parametric package envelope
+R44,RC0402FR-0722RL,0402,-48.0,-36.5,0,Top,ADC,Parametric package envelope
+R45,RC0402FR-0722RL,0402,-47.0,-35.0,0,Top,ADC,Parametric package envelope
+R46,RC0402FR-0722RL,0402,-45.5,-36.5,0,Top,ADC,Parametric package envelope
+R47,RC0402FR-0722RL,0402,-45.0,-15.0,0,Top,ADC,Parametric package envelope
+C17,GRM188R71H104KA93D,0603,-59.0,-25.0,0,Top,ADC,Parametric package envelope
+C18,GRM188R71H104KA93D,0603,-57.1,-26.5,0,Top,ADC,Parametric package envelope
+C19,GRM188R71H104KA93D,0603,-55.2,-25.0,0,Top,ADC,Parametric package envelope
+C20,GRM188R71H104KA93D,0603,-53.3,-26.5,0,Top,ADC,Parametric package envelope
+C21,GRM188R71H104KA93D,0603,-45.0,-25.0,0,Top,ADC,Parametric package envelope
+C22,GRM188R71H104KA93D,0603,-43.1,-26.5,0,Top,ADC,Parametric package envelope
+C23,Murata GRM188 series; 100nF,0603,-47.0,-13.0,0,Top,ADC,Parametric package envelope
+XADC,AK3BDAF1-100.0000T,AK3B-3225,-64.0,-18.0,0,Top,ADC,Parametric package envelope
+C24,Murata GRM188 series; 100nF,0603,-67.5,-18.0,0,Top,ADC,Parametric package envelope
+C25,Murata GRM188 series; 100nF,0603,-61.0,-15.5,0,Top,ADC,Parametric package envelope
+C26,Murata GRM188 series; 100nF,0603,-60.5,-19.0,0,Top,ADC,Parametric package envelope
+R48,Yageo RC0603FR series; 100R,0603,-57.5,-17.0,0,Top,ADC,Parametric package envelope
+UFPGA,LFE5U-25F-7TG144C,Package_QFP:TQFP-144_20x20mm_P0.5mm,-28,-30,0,Top,Capture,Parametric package envelope
+R49,Yageo RC0603FR series; 10k,0603,-9.0,-34.0,0,Top,Capture,Parametric package envelope
+R50,Yageo RC0603FR series; 10k,0603,-5.8,-34.0,0,Top,Capture,Parametric package envelope
+R51,Yageo RC0603FR series; 10k,0603,-4.6,-35.5,0,Top,Capture,Parametric package envelope
+R52,Yageo RC0603FR series; 10k,0603,-9.0,-36.5,0,Top,Capture,Parametric package envelope
+R53,Yageo RC0603FR series; 10k,0603,-5.8,-37.0,0,Top,Capture,Parametric package envelope
+R54,Yageo RC0603FR series; 10k,0603,-2.5999999999999996,-37.0,0,Top,Capture,Parametric package envelope
+R55,Yageo RC0603FR series; 10k,0603,-9.0,-39.0,0,Top,Capture,Parametric package envelope
+R56,Yageo RC0603FR series; 10k,0603,-8.8,-40.5,0,Top,Capture,Parametric package envelope
+R57,Yageo RC0603FR series; 10k,0603,-1.5999999999999996,-35.5,0,Top,Capture,Parametric package envelope
+C27,Murata GRM188 series; 100nF,0603,-15.5,-14.0,0,Top,Capture,Parametric package envelope
+C28,Murata GRM188 series; 100nF,0603,-15.5,-16.0,0,Top,Capture,Parametric package envelope
+C29,Murata GRM188 series; 100nF,0603,-15.5,-17.5,0,Top,Capture,Parametric package envelope
+C30,Murata GRM188 series; 100nF,0603,-14.5,-20.0,0,Top,Capture,Parametric package envelope
+C31,Murata GRM188 series; 100nF,0603,-14.5,-22.0,0,Top,Capture,Parametric package envelope
+C32,Murata GRM188 series; 100nF,0603,-14.5,-24.0,0,Top,Capture,Parametric package envelope
+C33,Murata GRM188 series; 4.7uF,0805,-5.0,-25.0,0,Top,Capture,Parametric package envelope
+C34,Murata GRM188 series; 100nF,0603,-12.5,-11.5,0,Top,Capture,Parametric package envelope
+C35,Murata GRM188 series; 100nF,0603,-12.5,-18.5,0,Top,Capture,Parametric package envelope
+C36,Murata GRM188 series; 100nF,0603,-11.5,-20.0,0,Top,Capture,Parametric package envelope
+C37,Murata GRM188 series; 100nF,0603,-11.5,-21.5,0,Top,Capture,Parametric package envelope
+C38,Murata GRM188 series; 4.7uF,0805,-1.0,-25.0,0,Top,Capture,Parametric package envelope
+C39,Murata GRM188 series; 100nF,0603,-9.5,-11.5,0,Top,Capture,Parametric package envelope
+C40,Murata GRM188 series; 100nF,0603,-9.5,-18.5,0,Top,Capture,Parametric package envelope
+C41,Murata GRM188 series; 100nF,0603,-8.5,-20.0,0,Top,Capture,Parametric package envelope
+C42,Murata GRM188 series; 100nF,0603,-8.5,-21.5,0,Top,Capture,Parametric package envelope
+C43,Murata GRM188 series; 100nF,0603,-10.0,-23.0,0,Top,Capture,Parametric package envelope
+C44,Murata GRM188 series; 100nF,0603,-10.0,-24.5,0,Top,Capture,Parametric package envelope
+C45,Murata GRM188 series; 4.7uF,0805,1.0,-27.0,0,Top,Capture,Parametric package envelope
+C46,Murata GRM188 series; 100nF,0603,-6.5,-11.5,0,Top,Capture,Parametric package envelope
+C47,Murata GRM188 series; 100nF,0603,-6.5,-18.5,0,Top,Capture,Parametric package envelope
+C48,Murata GRM188 series; 4.7uF,0805,4.0,-25.0,0,Top,Capture,Parametric package envelope
+UFLASH,W25Q32JVSSIQ,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,-9.0,-15.0,0,Top,Capture,Parametric package envelope
+C49,Murata GRM188 series; 100nF,0603,-2.5,-15.0,0,Top,Capture,Parametric package envelope
+JTAG,Samtec TSW-105-07-G-D,Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical,-6.0,-39.0,0,Top,Capture,Parametric package envelope
+JLOGIC,61201621721,Connector_IDC:IDC-Header_2x08_P2.54mm_Horizontal,-13,38,90,Top,Logic,Parametric package envelope
+R58,Yageo RC0603FR series; 100R,0603,-14.0,26.0,90,Top,Logic,Parametric package envelope
+R59,Yageo RC0603FR series; 100k,0603,-14.0,21.0,90,Top,Logic,Parametric package envelope
+D9,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,-14.0,23.5,90,Top,Logic,Parametric package envelope
+R60,Yageo RC0603FR series; 100R,0603,-11.5,26.0,90,Top,Logic,Parametric package envelope
+R61,Yageo RC0603FR series; 100k,0603,-11.5,21.0,90,Top,Logic,Parametric package envelope
+D10,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,-11.5,23.5,90,Top,Logic,Parametric package envelope
+R62,Yageo RC0603FR series; 100R,0603,-9.0,26.0,90,Top,Logic,Parametric package envelope
+R63,Yageo RC0603FR series; 100k,0603,-9.0,21.0,90,Top,Logic,Parametric package envelope
+D11,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,-9.0,23.5,90,Top,Logic,Parametric package envelope
+R64,Yageo RC0603FR series; 100R,0603,-6.5,26.0,90,Top,Logic,Parametric package envelope
+R65,Yageo RC0603FR series; 100k,0603,-6.5,21.0,90,Top,Logic,Parametric package envelope
+D12,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,-6.5,23.5,90,Top,Logic,Parametric package envelope
+R66,Yageo RC0603FR series; 100R,0603,-4.0,26.0,90,Top,Logic,Parametric package envelope
+R67,Yageo RC0603FR series; 100k,0603,-4.0,21.0,90,Top,Logic,Parametric package envelope
+D13,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,-4.0,23.5,90,Top,Logic,Parametric package envelope
+R68,Yageo RC0603FR series; 100R,0603,-1.5,26.0,90,Top,Logic,Parametric package envelope
+R69,Yageo RC0603FR series; 100k,0603,-1.5,21.0,90,Top,Logic,Parametric package envelope
+D14,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,-1.5,23.5,90,Top,Logic,Parametric package envelope
+R70,Yageo RC0603FR series; 100R,0603,1.0,26.0,90,Top,Logic,Parametric package envelope
+R71,Yageo RC0603FR series; 100k,0603,1.0,21.0,90,Top,Logic,Parametric package envelope
+D15,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,1.0,23.5,90,Top,Logic,Parametric package envelope
+R72,Yageo RC0603FR series; 100R,0603,3.5,26.0,90,Top,Logic,Parametric package envelope
+R73,Yageo RC0603FR series; 100k,0603,3.5,21.0,90,Top,Logic,Parametric package envelope
+D16,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,3.5,23.5,90,Top,Logic,Parametric package envelope
+ULOG,SN74LVC244APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,-5.0,16.0,0,Top,Logic,Parametric package envelope
+C50,Murata GRM188 series; 100nF,0603,1.0,15.0,0,Top,Logic,Parametric package envelope
+JUSB,USB4105-GF-A-060,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,-64,-47,0,Top,USB,Parametric package envelope
+UUSB,FT232HL-REEL,Package_QFP:LQFP-48_7x7mm_P0.5mm,-64,-36,0,Top,USB,Parametric package envelope
+R74,Yageo RC0603FR series; 0R,0603,-68.0,-30.0,0,Top,USB,Parametric package envelope
+R75,Yageo RC0603FR series; 12k 1%,0603,-71.0,-39.0,0,Top,USB,Parametric package envelope
+C51,Murata GRM188 series; 100nF,0603,-70.0,-28.5,0,Top,USB,Parametric package envelope
+C52,Murata GRM188 series; 100nF,0603,-67.0,-28.5,0,Top,USB,Parametric package envelope
+C53,Murata GRM188 series; 100nF,0603,-65.0,-30.0,0,Top,USB,Parametric package envelope
+C54,Murata GRM188 series; 100nF,0603,-62.5,-28.5,0,Top,USB,Parametric package envelope
+C55,Murata GRM188 series; 100nF,0603,-61.5,-30.0,0,Top,USB,Parametric package envelope
+C56,Murata GRM188 series; 4.7uF,0805,-58.0,-29.5,0,Top,USB,Parametric package envelope
+R76,Yageo RC0603FR series; 10k,0603,-71.0,-41.5,0,Top,USB,Parametric package envelope
+XUSB,ABM8-12.000MHZ-B2-T,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,-74.0,-35.0,0,Top,USB,Parametric package envelope
+C57,Murata GRM188 series; 18pF,0603,-77.5,-33.0,0,Top,USB,Parametric package envelope
+C58,Murata GRM188 series; 18pF,0603,-77.5,-37.0,0,Top,USB,Parametric package envelope
+UEE,93LC66BT-I/SN,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,-53.0,-38.0,0,Top,USB,Parametric package envelope
+R77,Yageo RC0603FR series; 0R,0603,-55.0,-42.0,0,Top,USB,Parametric package envelope
+R78,Yageo RC0603FR series; 2.2k,0603,-51.0,-42.0,0,Top,USB,Parametric package envelope
+C59,Murata GRM188 series; 100nF,0603,-47.5,-38.0,0,Top,USB,Parametric package envelope
+D17,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,-72.0,-44.0,0,Top,USB,Parametric package envelope
+D18,"PESD5V0S1UL,315",Diode_SMD:D_SOD-882,-70.5,-45.5,0,Top,USB,Parametric package envelope
+UAON,TLV75533PDBVR,Package_TO_SOT_SMD:SOT-23-5,-77.0,-23.0,0,Top,Power,Parametric package envelope
+C60,Murata GRM188 series; 1uF,0603,-80.5,-23.0,0,Top,Power,Parametric package envelope
+C61,Murata GRM188 series; 1uF,0603,-73.5,-22.0,0,Top,Power,Parametric package envelope
+UCC,TUSB320IRWBR,Package_DFN_QFN:Texas_X2QFN-12_1.6x1.6mm_P0.4mm,-77.0,-43.0,0,Top,Power,Parametric package envelope
+R79,Yageo RC0603FR series; 900k,0603,-83.0,-41.0,0,Top,Power,Parametric package envelope
+R80,Yageo RC0603FR series; 4.7k,0603,-83.0,-38.0,0,Top,Power,Parametric package envelope
+R81,Yageo RC0603FR series; 4.7k,0603,-79.6,-38.5,0,Top,Power,Parametric package envelope
+R82,Yageo RC0603FR series; 4.7k,0603,-78.2,-40.0,0,Top,Power,Parametric package envelope
+C62,Murata GRM188 series; 100nF,0603,-80.5,-45.0,0,Top,Power,Parametric package envelope
+UPOWER,ATTINY1604-SSNR,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,-77.0,-13.0,0,Top,Power,Parametric package envelope
+R83,Yageo RC0603FR series; 100k,0603,-71.0,-12.0,0,Top,Power,Parametric package envelope
+C63,Murata GRM188 series; 100nF,0603,-83.0,-13.0,0,Top,Power,Parametric package envelope
+JUPDI,Samtec TSW-103-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,-84.0,-20.0,0,Top,Power,Parametric package envelope
+USW,TPS22917DBVR,Package_TO_SOT_SMD:SOT-23-6,-67.0,-25.0,0,Top,Power,Parametric package envelope
+C64,Murata GRM188 series; 10nF,0603,-65.0,-22.5,0,Top,Power,Parametric package envelope
+C65,Murata GRM188 series; 10uF,0805,-71.0,-24.0,0,Top,Power,Parametric package envelope
+UP3V3,TPS62130RGTR,Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,15.0,-31.0,0,Top,Power,Parametric package envelope
+L1,Coilcraft XAL4020-222MEC,Inductor_SMD:L_Coilcraft_XAL4020-XXX,21.0,-31.0,0,Top,Power,Parametric package envelope
+C66,Murata GRM188 series; 10uF,0805,10.0,-31.0,0,Top,Power,Parametric package envelope
+C67,Murata GRM188 series; 22uF,1206,26.0,-31.0,0,Top,Power,Parametric package envelope
+R84,Yageo RC0603FR series; 312k,0603,18.0,-35.0,0,Top,Power,Parametric package envelope
+R85,Yageo RC0603FR series; 100k,0603,21.0,-35.0,0,Top,Power,Parametric package envelope
+C68,Murata GRM188 series; 3.3nF,0603,12.0,-35.0,0,Top,Power,Parametric package envelope
+UP2V5,TPS62130RGTR,Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,40.0,-31.0,0,Top,Power,Parametric package envelope
+L2,Coilcraft XAL4020-222MEC,Inductor_SMD:L_Coilcraft_XAL4020-XXX,46.0,-31.0,0,Top,Power,Parametric package envelope
+C69,Murata GRM188 series; 10uF,0805,35.0,-31.0,0,Top,Power,Parametric package envelope
+C70,Murata GRM188 series; 22uF,1206,51.0,-31.0,0,Top,Power,Parametric package envelope
+R86,Yageo RC0603FR series; 212k,0603,43.0,-35.0,0,Top,Power,Parametric package envelope
+R87,Yageo RC0603FR series; 100k,0603,46.0,-35.0,0,Top,Power,Parametric package envelope
+C71,Murata GRM188 series; 3.3nF,0603,37.0,-35.0,0,Top,Power,Parametric package envelope
+UD1V8,TPS62130RGTR,Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,15.0,-43.0,0,Top,Power,Parametric package envelope
+L3,Coilcraft XAL4020-222MEC,Inductor_SMD:L_Coilcraft_XAL4020-XXX,21.0,-43.0,0,Top,Power,Parametric package envelope
+C72,Murata GRM188 series; 10uF,0805,10.0,-43.0,0,Top,Power,Parametric package envelope
+C73,Murata GRM188 series; 22uF,1206,26.0,-43.0,0,Top,Power,Parametric package envelope
+R88,Yageo RC0603FR series; 125k,0603,18.0,-47.0,0,Top,Power,Parametric package envelope
+R89,Yageo RC0603FR series; 100k,0603,21.0,-47.0,0,Top,Power,Parametric package envelope
+C74,Murata GRM188 series; 3.3nF,0603,12.0,-47.0,0,Top,Power,Parametric package envelope
+UCORE1V1,TPS62130RGTR,Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,40.0,-43.0,0,Top,Power,Parametric package envelope
+L4,Coilcraft XAL4020-222MEC,Inductor_SMD:L_Coilcraft_XAL4020-XXX,46.0,-43.0,0,Top,Power,Parametric package envelope
+C75,Murata GRM188 series; 10uF,0805,35.0,-43.0,0,Top,Power,Parametric package envelope
+C76,Murata GRM188 series; 22uF,1206,51.0,-43.0,0,Top,Power,Parametric package envelope
+R90,Yageo RC0603FR series; 37.4k,0603,43.0,-47.0,0,Top,Power,Parametric package envelope
+R91,Yageo RC0603FR series; 100k,0603,46.0,-47.0,0,Top,Power,Parametric package envelope
+C77,Murata GRM188 series; 3.3nF,0603,37.0,-47.0,0,Top,Power,Parametric package envelope
+UADCLDO,TPS7A2018PDBVR,Package_TO_SOT_SMD:SOT-23-5,-15.0,-4.0,0,Top,Power,Parametric package envelope
+C78,Murata GRM188 series; 1uF,0603,-18.5,-4.0,0,Top,Power,Parametric package envelope
+C79,Murata GRM188 series; 1uF,0603,-11.5,-4.0,0,Top,Power,Parametric package envelope
+UNEG4,LM27761DSGR,Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm,18.0,-13.0,0,Top,Power,Parametric package envelope
+C80,Murata GRM188 series; 4.7uF,0805,14.0,-13.0,0,Top,Power,Parametric package envelope
+C81,Murata GRM188 series; 4.7uF,0805,22.0,-13.0,0,Top,Power,Parametric package envelope
+C82,Murata GRM188 series; 1uF,0603,18.0,-9.0,0,Top,Power,Parametric package envelope
+C83,Murata GRM188 series; 4.7uF,0805,22.0,-9.0,0,Top,Power,Parametric package envelope
+R92,Yageo RC0603FR series; 226k,0603,14.0,-17.0,0,Top,Power,Parametric package envelope
+R93,Yageo RC0603FR series; 100k,0603,18.0,-17.0,0,Top,Power,Parametric package envelope
+UNEG25,LM27761DSGR,Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm,40.0,-13.0,0,Top,Power,Parametric package envelope
+C84,Murata GRM188 series; 4.7uF,0805,36.0,-13.0,0,Top,Power,Parametric package envelope
+C85,Murata GRM188 series; 4.7uF,0805,44.0,-13.0,0,Top,Power,Parametric package envelope
+C86,Murata GRM188 series; 1uF,0603,40.0,-9.0,0,Top,Power,Parametric package envelope
+C87,Murata GRM188 series; 4.7uF,0805,44.0,-9.0,0,Top,Power,Parametric package envelope
+R94,Yageo RC0603FR series; 105k,0603,36.0,-17.0,0,Top,Power,Parametric package envelope
+R95,Yageo RC0603FR series; 100k,0603,40.0,-17.0,0,Top,Power,Parametric package envelope
+JCOM,FCR7350B,Connector:Banana_Cliff_FCR7350B_S16N-PC_Horizontal,35,24,-90,Top,DMM,Parametric package envelope
+JV,FCR7350R,Connector:Banana_Cliff_FCR7350R_S16N-PC_Horizontal,56,24,-90,Top,DMM,Parametric package envelope
+JMA,FCR7350Y,Connector:Banana_Cliff_FCR7350Y_S16N-PC_Horizontal,77,24,-90,Top,DMM,Parametric package envelope
+KDMMV,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,54.0,13.0,0,Top,DMM,Parametric package envelope
+Q5,"2N7002,215",Package_TO_SOT_SMD:SOT-23,61.0,10.0,0,Top,DMM,Parametric package envelope
+R96,Yageo RC0603FR series; 100k,0603,62.0,7.0,0,Top,DMM,Parametric package envelope
+D19,1N4148WS-7-F,Diode_SMD:D_SOD-323,60.5,17.0,0,Top,DMM,Parametric package envelope
+R97,Yageo RC0603FR series; 909k,1206,52.0,4.0,0,Top,DMM,Parametric package envelope
+R98,Yageo RC0603FR series; 100k,0603,52.0,0.0,0,Top,DMM,Parametric package envelope
+R99,Yageo RC0603FR series; 1k,0603,55.0,-1.0,0,Top,DMM,Parametric package envelope
+C88,Murata GRM188 series; 10nF,0603,58.0,-1.0,0,Top,DMM,Parametric package envelope
+D20,BAV21WS-7-F,Diode_SMD:D_SOD-323,55.0,2.0,0,Top,DMM,Parametric package envelope
+D21,BAV21WS-7-F,Diode_SMD:D_SOD-323,58.5,2.0,0,Top,DMM,Parametric package envelope
+KDMMR,G6K-2F-Y DC5,Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y,72.0,6.0,0,Top,DMM,Parametric package envelope
+Q6,"2N7002,215",Package_TO_SOT_SMD:SOT-23,79.0,3.0,0,Top,DMM,Parametric package envelope
+R100,Yageo RC0603FR series; 100k,0603,82.5,2.5,0,Top,DMM,Parametric package envelope
+D22,1N4148WS-7-F,Diode_SMD:D_SOD-323,78.5,10.0,0,Top,DMM,Parametric package envelope
+R101,Yageo RC0603FR series; 1k 0.1%,0603,67.0,-2.0,0,Top,DMM,Parametric package envelope
+R102,Yageo RC0603FR series; 100k 0.1%,0603,70.0,-2.0,0,Top,DMM,Parametric package envelope
+R103,Yageo RC0603FR series; 10k,0603,65.0,0.0,0,Top,DMM,Parametric package envelope
+C89,Murata GRM188 series; 10nF,0603,62.0,0.0,0,Top,DMM,Parametric package envelope
+D23,BAV21WS-7-F,Diode_SMD:D_SOD-323,65.0,-3.5,0,Top,DMM,Parametric package envelope
+D24,BAV21WS-7-F,Diode_SMD:D_SOD-323,61.5,-3.0,0,Top,DMM,Parametric package envelope
+F1,0466.125NRHF (verify interrupt rating),1206,77.0,14.0,0,Top,DMM,Parametric package envelope
+RSHUNT,Vishay PCNM2512E10R0BST5,2512,78.0,-0.5,0,Top,DMM,Parametric package envelope
+R104,Yageo RC0603FR series; 1k,0603,75.0,-4.0,0,Top,DMM,Parametric package envelope
+C90,Murata GRM188 series; 10nF,0603,78.0,-4.0,0,Top,DMM,Parametric package envelope
+D25,BAV21WS-7-F,Diode_SMD:D_SOD-323,75.0,-7.0,0,Top,DMM,Parametric package envelope
+D26,BAV21WS-7-F,Diode_SMD:D_SOD-323,78.5,-7.0,0,Top,DMM,Parametric package envelope
+UREF,REF3020AIDBZR,Package_TO_SOT_SMD:SOT-23,61.0,-11.0,0,Top,DMM,Parametric package envelope
+C91,Murata GRM188 series; 100nF,0603,57.5,-11.0,0,Top,DMM,Parametric package envelope
+C92,Murata GRM188 series; 1uF,0603,64.5,-11.0,0,Top,DMM,Parametric package envelope
+UDMM,ADS1220IPWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,70.0,-15.0,0,Top,DMM,Parametric package envelope
+C93,Murata GRM188 series; 100nF,0603,64.5,-15.0,0,Top,DMM,Parametric package envelope
+C94,Murata GRM188 series; 100nF,0603,75.5,-15.0,0,Top,DMM,Parametric package envelope
+JCOMP,Samtec TSW-102-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,-21,46,90,Top,Logic,Parametric package envelope
+R105,Yageo RC0603FR series; 1k,0603,-21.0,42.0,0,Top,Logic,Parametric package envelope
+R106,Yageo RC0603FR series; 330R,0603,15.0,33.0,90,Top,Logic,Parametric package envelope
+LED1,LTST-C190KGKT,LED_SMD:LED_0603_1608Metric,15.0,38.0,0,Top,Logic,Parametric package envelope
+R107,Yageo RC0603FR series; 330R,0603,19.2,33.0,90,Top,Logic,Parametric package envelope
+LED2,LTST-C190KGKT,LED_SMD:LED_0603_1608Metric,19.2,38.0,0,Top,Logic,Parametric package envelope
+R108,Yageo RC0603FR series; 330R,0603,23.4,33.0,90,Top,Logic,Parametric package envelope
+LED3,LTST-C190KGKT,LED_SMD:LED_0603_1608Metric,23.4,38.0,0,Top,Logic,Parametric package envelope
+R109,Yageo RC0603FR series; 330R,0603,27.1,33.0,90,Top,Logic,Parametric package envelope
+LED4,LTST-C190KGKT,LED_SMD:LED_0603_1608Metric,26.6,38.0,0,Top,Logic,Parametric package envelope
